@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Quantitative Futures Trading Research Papers (2018-2026) - What Actually Works vs What Fails">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0f2438"/>
+    </linearGradient>
+    <linearGradient id="accentGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="equityFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="failLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Card -->
+  <rect x="0" y="0" width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.55"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Left Content -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Eyebrow Pill -->
+    <rect x="44" y="34" width="338" height="28" rx="14" fill="#172554" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <circle cx="62" cy="48" r="4.5" fill="#22c55e"/>
+    <text x="76" y="53" fill="#bae6fd" font-size="12.5" font-weight="600" letter-spacing="0.6">OPEN EMPIRICAL ARCHIVE · 2018–2026</text>
+
+    <!-- Main Title -->
+    <text x="44" y="108" fill="#f8fafc" font-size="36" font-weight="800" letter-spacing="-0.5">What Actually Works in Futures Trading</text>
+    <text x="44" y="146" fill="url(#accentGreen)" font-size="25" font-weight="700">— And What Fails Under Real-World Audits</text>
+
+    <!-- Subtitle -->
+    <text x="44" y="182" fill="#cbd5e1" font-size="15.5">115 red-team-verified research papers across CME NQ, ES, YM &amp; COMEX GC (12.2M 1m bars).</text>
+    <text x="44" y="204" fill="#94a3b8" font-size="14.5">Causal t+1 fills · 2t/4t slippage · CME fees · BH-FDR · 5,000x block bootstrap · drift-null controls.</text>
+
+    <!-- Stat Cards -->
+    <g transform="translate(44, 228)">
+      <rect x="0" y="0" width="162" height="62" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+      <text x="14" y="25" fill="#22c55e" font-size="20" font-weight="800">OOS Sh 2.80</text>
+      <text x="14" y="46" fill="#94a3b8" font-size="11.5">4-Market Portfolio (2t)</text>
+
+      <rect x="176" y="0" width="162" height="62" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+      <text x="190" y="25" fill="#38bdf8" font-size="20" font-weight="800">115 Papers</text>
+      <text x="190" y="46" fill="#94a3b8" font-size="11.5">12.2M 1-Min Bars</text>
+
+      <rect x="352" y="0" width="170" height="62" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+      <text x="366" y="25" fill="#f87171" font-size="20" font-weight="800">0 / 83 ICT</text>
+      <text x="366" y="46" fill="#94a3b8" font-size="11.5">Passed Cross-Mkt Audit</text>
+
+      <rect x="536" y="0" width="178" height="62" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+      <text x="550" y="25" fill="#facc15" font-size="20" font-weight="800">0 / 51 Intraday</text>
+      <text x="550" y="46" fill="#94a3b8" font-size="11.5">ES/YM/GC ICT &amp; VWAP</text>
+    </g>
+  </g>
+
+  <!-- Right Chart Panel -->
+  <g transform="translate(808, 34)">
+    <rect x="0" y="0" width="352" height="256" rx="12" fill="#09101d" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="18" y="28" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">SIGNAL VS. NOISE (2018–2026)</text>
+    <text x="18" y="45" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">Illustrative OOS Equity: Verified vs. Hyped</text>
+
+    <!-- Chart Grid -->
+    <line x1="18" y1="78" x2="334" y2="78" stroke="#1e293b" stroke-dasharray="3,4"/>
+    <line x1="18" y1="126" x2="334" y2="126" stroke="#1e293b" stroke-dasharray="3,4"/>
+    <line x1="18" y1="174" x2="334" y2="174" stroke="#334155" stroke-width="1"/>
+    <line x1="18" y1="216" x2="334" y2="216" stroke="#1e293b" stroke-dasharray="3,4"/>
+
+    <!-- Verified Rising Curve Fill + Stroke -->
+    <path d="M 22 174 L 58 164 L 94 156 L 130 140 L 166 144 L 202 122 L 238 106 L 274 92 L 310 76 L 332 66 L 332 174 Z" fill="url(#equityFill)"/>
+    <path d="M 22 174 L 58 164 L 94 156 L 130 140 L 166 144 L 202 122 L 238 106 L 274 92 L 310 76 L 332 66" fill="none" stroke="url(#accentGreen)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="332" cy="66" r="4.5" fill="#22c55e"/>
+
+    <!-- Failed / High-Turnover Decay Curve -->
+    <path d="M 22 174 L 58 168 L 94 180 L 130 176 L 166 190 L 202 196 L 238 205 L 274 212 L 310 220 L 332 228" fill="none" stroke="url(#failLine)" stroke-width="2.5" stroke-dasharray="6,4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="332" cy="228" r="4" fill="#ef4444"/>
+
+    <!-- Legend -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11">
+      <line x1="18" y1="242" x2="34" y2="242" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+      <text x="40" y="246" fill="#cbd5e1">4-Mkt Verified (NQ+ES+YM+GC)</text>
+      <line x1="212" y1="242" x2="228" y2="242" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="4,3" stroke-linecap="round"/>
+      <text x="234" y="246" fill="#94a3b8">ICT / High-Turn VWAP</text>
+    </g>
+  </g>
+</svg>

@@ -1,37 +1,57 @@
 <div align="center">
 
-# Quantitative Futures Trading Research Papers (2018–2026)
+<img src="assets/banner.svg" alt="What Actually Works in Futures Trading — And What Fails Under Real-World Audits" width="100%" />
 
-**A red-team-audited archive of 115 empirical studies across CME Equity Index (`NQ`/`MNQ`, `ES`/`MES`, `YM`/`MYM`) and COMEX Gold (`GC`/`MGC`) futures.**
+<br />
 
 [![Papers](https://img.shields.io/badge/Research_Papers-115-1f6feb?style=flat-square)](#repository-structure--paper-index)
 [![Dataset](https://img.shields.io/badge/Dataset-12.2M_1m_Bars_(2018--2026)-0e8a16?style=flat-square)](#methodology--audit-standards)
-[![Markets](https://img.shields.io/badge/Markets-NQ_%C2%B7_ES_%C2%B7_YM_%C2%B7_GC-5319e7?style=flat-square)](#headline-scorecard)
+[![Markets](https://img.shields.io/badge/Markets-NQ_%C2%B7_ES_%C2%B7_YM_%C2%B7_GC-5319e7?style=flat-square)](#what-actually-works-vs-what-fails)
 [![Audit](https://img.shields.io/badge/Audit-Red--Team_Verified-d93f0b?style=flat-square)](papers/03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md)
-[![Scope](https://img.shields.io/badge/Scope-Papers_Only_(No_Raw_Data)-57606a?style=flat-square)](#scope-notice)
+[![AI Ready](https://img.shields.io/badge/AI_Search-llms.txt_%2B_AGENTS.md-0891b2?style=flat-square)](llms.txt)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-[Headline Scorecard](#headline-scorecard) •
-[Research Pipeline](#causal-research--red-team-pipeline) •
-[Portfolio Architecture](#verified-4-market-portfolio-architecture) •
+[What Works vs. Fails](#what-actually-works-vs-what-fails) •
+[Campaign Scorecard](#headline-scorecard) •
+[Pipeline](#causal-research--red-team-pipeline) •
+[Portfolio](#verified-4-market-portfolio-architecture) •
 [Paper Index](#repository-structure--paper-index) •
-[Methodology](#methodology--audit-standards) •
+[FAQ](#frequently-asked-questions-faq) •
 [Human Guide](#setup--usage-instructions-humans) •
-[AI Agent Guide](#setup--usage-instructions-ai-agents)
+[AI Guide](#setup--usage-instructions-ai-agents)
 
 </div>
 
 ---
 
-## Scope Notice
+## Why This Archive Exists
 
-> **Research Papers Only:** This repository intentionally contains **only sanitized Markdown research papers and documentation**. Raw Databento market data (`.parquet`, `.csv`, `.dbn`, `.zip`), API keys, broker credentials, and proprietary live/backtest execution scripts are excluded. All results are self-contained and reproducible from clean-room CME/COMEX 1-minute OHLCV data using the methodology documented below.
+Most online trading content only publishes cherry-picked screenshots, zero-slippage backtests, or survivorship-biased narratives. **This repository is an open, evidence-backed archive for futures traders and quantitative researchers who want to see what actually works—and what fails—when tested honestly.**
+
+Every claim in these **115 empirical research papers** is tested across **9 years (2018–2026)** of CME Equity Index (`NQ`/`MNQ`, `ES`/`MES`, `YM`/`MYM`) and COMEX Gold (`GC`/`MGC`) 1-minute futures data (**~12.2 million bars**) under strictly causal next-bar-open execution, stop-first intrabar resolution, exact contract-roll protection, realistic CME/Tradovate commissions, **2-tick and 4-tick round-trip slippage stress**, Benjamini-Hochberg FDR (`q <= 0.05`), 5,000× block bootstraps, and direction-matched drift-null controls.
+
+> **Research Papers Only (Zero Hype, Zero Proprietary Lock-In):** This archive intentionally contains **only sanitized Markdown research papers and documentation**. Raw Databento market data (`.parquet`, `.csv`, `.dbn`, `.zip`), API keys, broker credentials, and proprietary execution scripts are excluded. Every finding is self-contained and reproducible in a clean room using the documented methodology.
+
+---
+
+## What Actually Works vs. What Fails
+
+| Category | Strategy / Concept Family | Empirical Verdict | Verified Evidence (2018–2026) | Source Paper |
+| :--- | :--- | :---: | :--- | :--- |
+| ✅ **WORKS** | **NQ Multi-Engine Portfolio** (`UPG_5Eng_InvVol_DEV`: NoiseBand + Joop 5m + Overnight Red-Day + Daily ZScore5 + WideYest) | **Verified Edge** | `+$1,001,919` (`1t` Sh **2.17**), `4t` Sh **1.90**, `+1m` delay Sh **2.06**, **9/9 positive years**; `MNQ` `1t` `+$97,121` (Sh **2.10**, DD `-$4,129`) | [ALGOVIBES_2026_RESEARCH_REPORT.md](papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md) |
+| ✅ **WORKS** | **Cross-Market Daily Mean Reversion** (`ES`, `YM`, `GC`: Daily IBS, RSI2, 2-Down RTH Rebound) | **Verified Diversifier** | **36/36** parameter plateau, `+0.003` to `+0.056` corr to NQ; lifts 4-market `2t` ALL Sh **2.06 → 2.45**, OOS (`2024–2026`) Sh **2.28 → 2.80**, MaxDD **-20.7%** | [V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md](papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md) |
+| ✅ **WORKS** | **Micro-Sized Prop-Firm Risk Control** (`MNQ` + Causal ATR14 Volatility Targeting) | **Survivable Sizing** | Eliminates the `58%–100%` trailing-drawdown breach cliff seen on full-size `NQ` while preserving positive expectancy | [APEX_BRIDGE_AND_RUNNER_REPORT.md](papers/04-algovibes-2026-and-cross-market/APEX_BRIDGE_AND_RUNNER_REPORT.md) |
+| ❌ **FAILS** | **Mechanical ICT / Smart Money Concepts** (83 patterns: FVG, Order Blocks, BOS/MSS, Liquidity Sweeps, Killzones) | **0 / 83 Survived** | Audited across `4.6M` 1m bars and `73.5M` event rows (`NQ` & `GC`); **zero** passed cross-market 5m repeatability | [ICT_Terminology_Audit.md](papers/02-ict-and-market-physics-audits/ICT_Terminology_Audit.md) |
+| ❌ **FAILS** | **Intraday ICT & High-Turnover VWAP on ES / YM / GC** (51 intraday designs tested) | **0 / 51 Survived** | **100% failure rate** once realistic `2t`/`4t` slippage, CME fees, and OOS splits are applied; commission drag destroys thin intraday signals | [V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md](papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md) |
+| ❌ **FAILS** | **Non-NQ Intraday Breakouts** (`ES`, `YM`, `GC` breakout clones) | **Fails OOS** | Intraday momentum breakouts that work on `NQ` degrade sharply on `ES`, `YM`, and `GC`, where daily mean reversion dominates | [V9_UNTOUCHED_ES_YM_REPORT.md](papers/03-strategy-lab-and-red-team-audits/V9_UNTOUCHED_ES_YM_REPORT.md) |
+| ❌ **FAILS** | **Full-Size `NQ` on Prop-Firm Evals & "60%/mo" Claims** | **58%–100% Breach** | **0** honest strategies pass a 60%/mo single-month target; full-size `NQ` blows Apex 50K–100K trailing drawdowns | [Apex_100K_Verdict.md](papers/05-apex-evaluation-studies/Apex_100K_Verdict.md) |
+| 🚫 **QUARANTINED** | **Data-Mined / Lookahead Rescues** (`K1_GapAlign_15mDisplace`, Seline London Reversal, `E6` Partials) | **Overfit / Bugged** | Permanently quarantined after forensic red-team audits exposed 345,600-trial winner's curse and post-hoc snooping | [MASTER_RED_TEAM_AUDIT_AND_FIXES.md](papers/03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md) |
 
 ---
 
 ## Headline Scorecard
 
-Across **9 years** of 1-minute futures data (**~12.2 million bars**: `NQ` 3.01M, `ES` 3.11M, `YM` 3.09M, `GC` 3.01M; `2018-01-01` to `2026-10-30`) tested under strictly causal next-bar-open execution, stop-first intrabar resolution, exact contract-roll protection, realistic CME/Tradovate fees, and 1-tick to 4-tick slippage stress:
+Summary across all five major research campaigns (**~12.2M 1-minute bars**: `NQ` 3.01M, `ES` 3.11M, `YM` 3.09M, `GC` 3.01M; `2018-01-01` to `2026-10-30`):
 
 | Campaign / Study | Scope Tested | Verdict | Key Verified Metrics | Flagship Paper |
 | :--- | :--- | :---: | :--- | :--- |
@@ -89,8 +109,11 @@ flowchart TB
 
 ```text
 trading-research-papers/
-├── README.md                                          # Main index, diagrams, human & AI usage guide
+├── README.md                                          # Main index, What Works vs Fails, diagrams, FAQ, guides
 ├── AGENTS.md                                          # Dedicated operating & verification guide for AI agents
+├── llms.txt                                           # Machine-readable summary & index for AI search engines
+├── assets/
+│   └── banner.svg                                     # Custom repository hero graphic
 ├── LICENSE                                            # MIT License
 ├── .gitignore                                         # Blocks raw market data, secrets, and local artifacts
 └── papers/
@@ -177,6 +200,27 @@ Every flagship and remediated study (`v2`–`v11`) enforces these non-negotiable
 
 ---
 
+## Frequently Asked Questions (FAQ)
+
+### What futures trading strategies actually work out-of-sample?
+Two distinct structural families survived full 2018–2026 red-team audits, `2t`/`4t` slippage, and untouched 2024–2026 OOS holdout:
+1. **Volatility- & overnight-regime-aligned NQ momentum/mean-reversion** (`UPG_5Eng_InvVol_DEV`: St. Gallen NoiseBand, Joop 5m Trail, Overnight Red-Day Long, Daily ZScore5 MR, and WideYest 10:01–12:00 ET), achieving `1t` Sharpe `2.17` and `4t` Sharpe `1.90` with `9/9` positive years.
+2. **Low-turnover daily mean reversion on ES, YM, and GC** (Daily Internal Bar Strength `IBS`, `RSI2`, and `2-Down` RTH Rebound), which showed a `36/36` parameter plateau and lifted the combined 4-market OOS Sharpe from `2.28` to `2.80` while cutting MaxDD by `20.7%`.
+
+### Do ICT / Smart Money Concepts (FVG, Order Blocks, Liquidity Sweeps) work mechanically?
+Not in our audits. Across **83 mechanical ICT/PA definitions** tested on `4.6M` 1-minute bars (`73.5M` event rows), **0 / 83** passed cross-market 5-minute repeatability. In the clean 2,499-cell Market Physics Encyclopedia, **94.76%** of cells were indistinguishable from direction-matched random drift, and in `v11`, **0 / 51** intraday ICT and VWAP setups survived on `ES`, `YM`, and `GC` after realistic commissions and slippage.
+
+### Why do most intraday VWAP and non-NQ breakout strategies fail?
+Two reasons: **friction drag** and **market microstructure**. High-turnover intraday VWAP and sweep setups generate thin gross expectancy per trade that collapses under realistic `2t`/`4t` round-trip slippage and CME fees. Meanwhile, `ES`, `YM`, and `GC` exhibit stronger short-horizon mean reversion than `NQ`, causing pure intraday breakout clones tuned on `NQ` to underperform or fail out-of-sample on other futures.
+
+### Can you pass an Apex or prop-firm evaluation trading full-size `NQ`?
+In minute-by-minute EOD and Intraday trailing-drawdown simulations (`APEX_BRIDGE_AND_RUNNER_REPORT.md`), trading full-size `NQ` produced **58% to 100% breach rates** across Apex 50K–100K accounts, and **0** honest strategies hit a 60%/month single-month pass rate. Surviving prop-firm rules requires micro-sizing (`MNQ`) with causal ATR14 volatility targeting.
+
+### Why are there no raw market data files or trading bots in this repository?
+Raw CME/COMEX 1-minute historical data (e.g., Databento `GLBX.MDP3`) is licensed and cannot be redistributed, and keeping this repository **research-papers-only** ensures zero credential/PII risk and fast cloning (`~0.6 MB`). Every report documents the exact rules, splits, and friction schedule needed for an independent clean-room reproduction.
+
+---
+
 ## Setup & Usage Instructions (Humans)
 
 ### 1. Clone and Browse Locally
@@ -218,10 +262,10 @@ To independently reproduce any study in this archive:
 ```bibtex
 @misc{trading_research_papers_2026,
   author = {zackruce},
-  title  = {Quantitative Futures Trading Research Papers (2018--2026): Empirical Audits of ICT, Market Physics, Algovibes 2026, Cross-Market Diversification, and Prop-Firm Evaluations},
+  title  = {Quantitative Futures Trading Research Papers (2018--2026): Empirical Audits of What Works vs. What Fails in CME NQ, ES, YM, and COMEX GC Futures},
   year   = {2026},
   url    = {https://github.com/zackruce/trading-research-papers},
-  note   = {Sanitized research-papers-only archive covering CME NQ, ES, YM, and COMEX GC futures}
+  note   = {Sanitized research-papers-only archive of 115 red-team-audited studies}
 }
 ```
 
@@ -229,7 +273,7 @@ To independently reproduce any study in this archive:
 
 ## Setup & Usage Instructions (AI Agents)
 
-AI coding and research agents (Claude Code, Codex, Gemini, Cursor, or custom agent loops) should read **[`AGENTS.md`](AGENTS.md)** before answering questions, summarizing findings, or writing clean-room reproduction code.
+AI coding and research agents (Claude Code, Codex, Gemini, Cursor, Perplexity, or custom agent loops) should read **[`AGENTS.md`](AGENTS.md)** and **[`llms.txt`](llms.txt)** before answering questions, summarizing findings, or writing clean-room reproduction code.
 
 | Agent Rule | Requirement |
 | :--- | :--- |

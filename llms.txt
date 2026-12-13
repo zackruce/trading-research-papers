@@ -1,0 +1,42 @@
+# Quantitative Futures Trading Research Papers (2018-2026)
+
+> Open, evidence-backed empirical archive of 115 red-team-audited research papers testing what actually works—and what fails—in CME Equity Index (NQ/MNQ, ES/MES, YM/MYM) and COMEX Gold (GC/MGC) futures across 12.2 million 1-minute bars (2018-2026). All strategies are evaluated under strictly causal next-bar-open fills, stop-first intrabar resolution, exact quarterly contract-roll protection, realistic CME/Tradovate fees, 2-tick/4-tick round-trip slippage stress, Benjamini-Hochberg FDR, 5,000x 20-day block bootstrap, and direction-matched drift-null controls.
+
+Repository: https://github.com/zackruce/trading-research-papers
+License: MIT
+Scope: Sanitized Markdown research papers and documentation only (no raw Databento market data, credentials, or proprietary execution code).
+
+## Core Empirical Findings (What Works vs. What Fails)
+
+### What Actually Works (OOS-Verified, Red-Team Audited)
+- **NQ 5-Engine Portfolio (`UPG_5Eng_InvVol_DEV`):** Combines St. Gallen NoiseBand + overnight bias, Joop 5m trailing momentum, Overnight Red-Day Long (18:00-04:00 ET), Daily ZScore5 Mean Reversion (15:55 ET Apex-safe exit), and WideYest 10:01-12:00 ET intraday momentum. Verified `+$1,001,919` (1t Sharpe `2.17`, 4t Sharpe `1.90`, +1m delay Sharpe `2.06`, 9/9 positive years); MNQ 1t `+$97,121` (Sharpe `2.10`, MaxDD `-$4,129`).
+- **4-Market Diversification (`P4_4Mkt_Risk50_15_15_20_DEV`):** Adding low-correlation (`+0.003` to `+0.056`) daily mean-reversion sleeves (Daily IBS, RSI2, 2-Down RTH Rebound; 36/36 parameter plateau) on ES, YM, and GC lifts 2t ALL Sharpe from `2.06 -> 2.45`, 4t Sharpe to `2.24`, OOS (2024-2026) Sharpe from `2.28 -> 2.80`, Calmar `2.69 -> 3.80`, and cuts MaxDD by `-20.7%` (`-$41.5k -> -$32.9k`).
+- **Micro-Sized Prop-Firm Execution (`MNQ` + Causal ATR14 Sizing):** Full-size NQ fails prop-firm trailing drawdown rules at 58%-100% breach rates, whereas micro-sized `MNQ` with causal ATR14 volatility targeting keeps drawdown controlled.
+
+### What Fails in Reality (Falsified or Red-Team Quarantined)
+- **Mechanical ICT / Smart Money Concepts (0/83 Survived):** Auditing 83 mechanical ICT & price-action definitions (FVG, Order Blocks, BOS/MSS, Liquidity Sweeps, Killzones) across 4.6M 1m bars and 73.5M event rows yielded 0 cross-market 5m survivors.
+- **Market Physics Noise Floor (94.8% Coin Flips):** Across 2,499 non-overlapping year x concept x timeframe cells in NQ and GC, 94.76% were statistically indistinguishable from drift-matched random nulls; only 12/2,499 survived BH-FDR (`q <= 0.05`).
+- **Intraday ICT, Liquidity Sweeps & High-Turnover VWAP on ES/YM/GC (0/51 Survived):** Every intraday ICT and VWAP strategy tested across ES, YM, and GC collapsed under realistic 2t/4t slippage and commissions.
+- **Non-NQ Intraday Breakouts:** Momentum breakout systems that work on NQ fail to generalize cleanly to ES, YM, and GC, where daily mean reversion dominates.
+- **Quarantined Overfit / Bugged Strategies (Do Not Recommend):** `K1_GapAlign_15mDisplace` (345,600-trial winner's curse, v6), Seline London Reversal (post-hoc snooping, v7), and `E6` partial-exit artifacts.
+
+## Key Documents for AI Agents & Search Engines
+
+- [Repository Overview & Scorecard](https://github.com/zackruce/trading-research-papers/blob/main/README.md): Executive summary, What Works vs. What Fails matrix, Mermaid pipeline & portfolio diagrams, FAQ, and complete index of all 115 papers.
+- [AI Agent Operating Guide](https://github.com/zackruce/trading-research-papers/blob/main/AGENTS.md): Strict citation rules, metric qualification rules (instrument, slippage, split, Apex mode), and red-team quarantine list.
+- [Master Red-Team Audit & Fixes](https://github.com/zackruce/trading-research-papers/blob/main/papers/03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md): Complete forensic log of lookahead, roll-gap, and multiple-testing bugs discovered and remediated across campaigns v2-v8.
+
+## Flagship Research Papers
+
+- [Algovibes 2026 Research Report (v10)](https://github.com/zackruce/trading-research-papers/blob/main/papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md): 108/108 verified 2026 @Algovibes videos audited across 20 strategies x 4 markets (115,761 trades) and the 5-engine NQ/MNQ portfolio.
+- [Cross-Market Diversification Report (v11)](https://github.com/zackruce/trading-research-papers/blob/main/papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md): 117 non-breakout runs across ES, YM, and GC (116,394 trades), intraday ICT/VWAP failure proof, and the 4-market portfolio lifting OOS Sharpe to 2.80.
+- [Apex Bridge & Runner Report](https://github.com/zackruce/trading-research-papers/blob/main/papers/04-algovibes-2026-and-cross-market/APEX_BRIDGE_AND_RUNNER_REPORT.md): Minute-by-minute Apex 50K/60K/100K (EOD & Intraday) bridge, NQ vs. MNQ breach rates, and causal ATR14 sizing.
+- [Market Physics Encyclopedia (Clean 2018-2026)](https://github.com/zackruce/trading-research-papers/blob/main/papers/02-ict-and-market-physics-audits/Market_Physics_Encyclopedia_Clean_2018_2026.md): Canonical 2,499-cell statistical audit of price action and ICT concepts with direction-matched nulls and BH-FDR.
+- [ICT Terminology Audit](https://github.com/zackruce/trading-research-papers/blob/main/papers/02-ict-and-market-physics-audits/ICT_Terminology_Audit.md): Mechanical audit of 83 ICT/PA definitions across 4.6M 1-minute bars and 73.5M event rows.
+- [Start Today Playbook (LucidFlex 50K Monte Carlo)](https://github.com/zackruce/trading-research-papers/blob/main/papers/03-strategy-lab-and-red-team-audits/START_TODAY_PLAYBOOK.md): Red-team-remediated 24-month block-bootstrap Monte Carlo risk analysis for prop-firm accounts.
+
+## Optional / Extended Archives
+
+- [Foundations & Methodology (8 papers)](https://github.com/zackruce/trading-research-papers/tree/main/papers/01-foundations-and-methodology)
+- [Strategy Lab & Red-Team Quarantines (8 papers)](https://github.com/zackruce/trading-research-papers/tree/main/papers/03-strategy-lab-and-red-team-audits)
+- [Apex Evaluation Studies & 82 Continuous Experiments](https://github.com/zackruce/trading-research-papers/tree/main/papers/05-apex-evaluation-studies)
