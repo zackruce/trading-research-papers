@@ -143,12 +143,12 @@ The archives contain one-minute total volume. Exact point of control, value-area
 Verified every annual count against **210 event, zone and daily ledger files**. Also checked **4,200** forward paths with an independent scalar pass and **17,722,414** term-bar classifications for changes when later candles were removed.
 
 - [Exact definitions and untestable claims](Definitions_and_Coverage.md)
-- [Every annual result by term, stage, market, timeframe and higher-timeframe context](Annual_Pattern_Results.csv)
-- [Every annual zone lifecycle by term](Annual_Zone_Lifecycle.csv)
-- [Annual sweep-to-MSS counts at 3, 6, and 12 bars](Annual_Sweep_to_MSS.csv)
-- [Annual agreement between profile estimates](Annual_Profile_Agreement.csv)
-- [Repeatability by term, market and timeframe](Terminology_Repeatability.csv)
-- [Frozen settings and input fingerprints](frozen-plan.json)
-- [Daily and event ledgers](ledgers)
+- `Every annual result by term, stage, market, timeframe and higher-timeframe context`
+- `Every annual zone lifecycle by term`
+- `Annual sweep-to-MSS counts at 3, 6, and 12 bars`
+- `Annual agreement between profile estimates`
+- `Repeatability by term, market and timeframe`
+- `Frozen settings and input fingerprints`
+- `Daily and event ledgers`
 
 In the local Parquet ledgers, times ending in utc_minute are minutes since 1970-01-01 UTC. A timestamp of −1 means unavailable. first_barrier is 1 favorable, −1 adverse, 2 same-minute tie, 0 neither and −9 censored. The daily ledgers omit zero-event term/day pairs. Details are reproducible with ict_research.terminology_audit and ict_research.terminology_report.

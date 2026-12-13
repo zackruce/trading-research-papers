@@ -101,10 +101,10 @@ For each frozen candidate, cost and year, the simulator resampled 3,000 paths pe
 
 ## Evidence
 
-- [Exact monthly attempts, weekly starts and nonoverlapping windows](Apex_Window_Ledger.csv)
-- [Walk-forward winners and selection ranks](Earlier_Only_Selections.csv)
-- [Monte Carlo results](Apex_Monte_Carlo.csv)
-- [Frozen research design](Apex_Frozen_Design.json)
+- `Exact monthly attempts, weekly starts and nonoverlapping windows`
+- `Walk-forward winners and selection ranks`
+- `Monte Carlo results`
+- `Frozen research design`
 
 - [Apex EOD](https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/)
 - [Apex Intraday](https://apextraderfunding.com/help-center/evaluation-accounts/ea/intraday-trailing-drawdown-evaluations/)

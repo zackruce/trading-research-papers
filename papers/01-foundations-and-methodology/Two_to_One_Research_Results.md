@@ -27,4 +27,4 @@ The highest-ranked GC rule was a 4-hour range snapback. At two ticks it won 55.7
 
 Execution cross-check: 56,214 simulated trade outcomes agreed in net P&L, stop-risk units and gap flags with the existing scalar simulator adapted to the same brackets and time limits. This checks the two implementations against one another on minute bars. Actual bid/ask fills were outside this study.
 
-[Frozen plan](plan.json) | [2025 and holdout decisions](results.json) | [NQ development](nq-development.json) | [GC development](gc-development.json)
+`Frozen plan` | `2025 and holdout decisions` | `NQ development` | `GC development`

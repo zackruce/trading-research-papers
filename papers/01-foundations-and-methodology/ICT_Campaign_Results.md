@@ -17,11 +17,11 @@ MSS means market structure shift, confirmed when price closes through an already
 | GC | Sweep + MSS | 91 | −$4,085 | −$41.94 to $6.60 | 97 | −$3,965 | −$39.13 to $6.93 | −$8,050 |
 | GC | Sweep + MSS + FVG retrace | 54 | −$1,870 | −$23.48 to $8.99 | 54 | −$3,640 | −$30.24 to $2.34 | −$5,510 |
 
-Intervals are descriptive estimates from 1,000 resamples of five-session blocks. They cover session-average P&L over complete development sessions, including zero-trade days. The [interval file](development-intervals.json) also covers differences against both controls. The [NQ](nq-2020-2024-study/results/report.json) and [GC](gc-2020-2024-study/results/report.json) reports record the exact control results, drawdowns, session coverage, and normalized-file hashes. The largest closed-trade drawdowns across a single year were $23,475 for NQ and $14,875 for GC, both on sweep and reclaim. Minute bars give provisional fills. Intraminute order, spreads, and queue position remain unverified.
+Intervals are descriptive estimates from 1,000 resamples of five-session blocks. They cover session-average P&L over complete development sessions, including zero-trade days. The `interval file` also covers differences against both controls. The `NQ` and `GC` reports record the exact control results, drawdowns, session coverage, and normalized-file hashes. The largest closed-trade drawdowns across a single year were $23,475 for NQ and $14,875 for GC, both on sweep and reclaim. Minute bars give provisional fills. Intraminute order, spreads, and queue position remain unverified.
 
 ## Repository queue
 
-All 23 public source checkouts resolved to pinned commits. The [checkout log](repository-audit-local.json) records commands, full commit IDs, tracked license files and available top-level manifests. In the following table, **source only** means the checkout and metadata were checked. The browser fixture runner used generated prices and ran sequentially without mounting the project data directory.
+All 23 public source checkouts resolved to pinned commits. The `checkout log` records commands, full commit IDs, tracked license files and available top-level manifests. In the following table, **source only** means the checkout and metadata were checked. The browser fixture runner used generated prices and ran sequentially without mounting the project data directory.
 
 | # | Repository | Commit | Runtime outcome or remaining work |
 | ---: | --- | --- | --- |

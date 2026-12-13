@@ -19,4 +19,4 @@ Results are for one contract per trade, a $5 round-trip fee, and one or two tick
 
 No variant advanced to the 2025 screen. The January-October 2026 holdout stayed untouched.
 
-[Frozen rules](plan.json) | [Year-by-year results](results.json)
+`Frozen rules` | `Year-by-year results`

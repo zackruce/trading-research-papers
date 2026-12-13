@@ -29,8 +29,8 @@ The independent reviewer matched the account replay to a separate scalar ledger 
 The available archive stops on October 30, 2026. Intraday sequencing inside one-minute bars is bounded conservatively. Micros reference full-size prices in these tests. No prop account was bought or traded.
 
 - [Full rules, exact recipes, yearly outcomes and 72,000 first-study resamples](Apex_100K_Monthly_Research.md)
-- [Apex three-branch CSV](Apex_Three_Branch_Comparison.csv)
-- [Lock for a genuinely unseen challenge](Apex_Next_Challenge_Lock.json)
+- `Apex three-branch CSV`
+- `Lock for a genuinely unseen challenge`
 - [Apex EOD rules](https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/)
 - [Apex Intraday rules](https://apextraderfunding.com/help-center/evaluation-accounts/ea/intraday-trailing-drawdown-evaluations/)
 - [Apex Tradovate commissions](https://apextraderfunding.com/help-center/tradovate/tradovate-commission-instruments/)

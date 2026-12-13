@@ -25,9 +25,9 @@ The independent audit reproduced all 1,825 simulated trades across the base case
 
 The strongest NQ 4-hour training rule received a separate 2023 diagnostic. It made $4,385 at one tick and $330 at four ticks on 199 base trades. It remained outside the locked 2024 comparison.
 
-[2023 comparison by timeframe](mtf-v1/frame-confirmation-diagnostic.json)
+`2023 comparison by timeframe`
 
-[Four-timeframe plan](mtf-v1/plan.json) · [NQ detail](mtf-v1/nq-results.json) · [GC detail](mtf-v1/gc-results.json)
+`Four-timeframe plan` · `NQ detail` · `GC detail`
 
 ## Session-pattern study
 
@@ -59,6 +59,6 @@ Drawdown is the largest peak-to-trough drop in cumulative closed-trade P&L.
 NQ had no qualifying 2025 setup, so the 2026 performance comparison stayed closed.
 GC had no qualifying 2025 setup, so the 2026 performance comparison stayed closed.
 
-[NQ recent detail](session-edge-v1/nq-results.json) · [GC recent detail](session-edge-v1/gc-results.json)
+`NQ recent detail` · `GC recent detail`
 
-[Session study plan](session-edge-v1/plan.json) · [NQ development](session-edge-v1/nq-development.json) · [GC development](session-edge-v1/gc-development.json)
+`Session study plan` · `NQ development` · `GC development`

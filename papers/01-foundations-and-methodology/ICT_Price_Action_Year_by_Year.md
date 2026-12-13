@@ -69,4 +69,4 @@ As an example, Topstep currently lists a $2,000 trailing loss limit on its $50K 
 
 The price-action definitions were explicit approximations to named trading concepts. No test covered every discretionary interpretation. The prior-session sweep checks the preceding observed session endpoints. Minutes with no print may still be absent. Sampled signals matched after truncating future data. An execution comparison matched 18,960 sampled 2R trade outcomes to the earlier engine. Flexible target and mark-to-market heat fixtures also passed.
 
-[Frozen plan](plan.json) | [Annual results](results.json) | [Context diagnostics](diagnostics.json) | [ICT and volume lane results](ict-volume-lanes.json)
+`Frozen plan` | `Annual results` | `Context diagnostics` | `ICT and volume lane results`

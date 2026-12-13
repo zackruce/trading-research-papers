@@ -148,15 +148,15 @@ The annual file records each context alone, both contexts together, no context, 
 
 All **7,323** evaluation-ledger scenario rows were reconciled to an independent scalar minute replay. Price profiles still use minute volume approximations. The archive lacks trade-level and queue observations for venue-accurate fills.
 
-- [Screen coverage](Grid_Coverage_By_Year.csv)
-- [Standalone results by concept](Concept_Standalone_By_Year.csv)
-- [Paired context contributions by concept and year](Concept_Context_Contribution_By_Year.csv)
-- [Annual selection and ablations](Annual_Walk_Forward.csv)
-- [Monte Carlo tails and adjusted p-values](Monte_Carlo_Session_Blocks.csv)
-- [Gate decisions](Promotion_Verdict.json)
-- [Frozen study](Frozen_Combination_Plan.json)
+- `Screen coverage`
+- `Standalone results by concept`
+- `Paired context contributions by concept and year`
+- `Annual selection and ablations`
+- `Monte Carlo tails and adjusted p-values`
+- `Gate decisions`
+- `Frozen study`
 - [Independent bias audit](Independent_Audit.md)
-- [Original concept definitions](definitions/Original_Definitions.md) and [expanded definitions](definitions/Expanded_Definitions.md)
-- [Prior daily profile research](definitions/Expanded_ICT_Price_Action_and_Profile_Audit.md) and [identification bounds](definitions/Daily_Profile_Identification.csv)
+- `Original concept definitions` and `expanded definitions`
+- `Prior daily profile research` and `identification bounds`
 
 Method context. [Technical-trading-rule data-snooping and the bootstrap](https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00163), [CME NQ specifications](https://www.cmegroup.com/markets/equities/nasdaq/e-mini-nasdaq-100.contractSpecs.html), [CME GC specifications](https://www.cmegroup.com/market-regulation/files/gold-futures-and-options-fact-card.pdf).

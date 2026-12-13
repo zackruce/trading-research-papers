@@ -41,13 +41,13 @@ python -B -m ict_research.repositories
 
 The demo reports use generated fixtures. The repository runner checks out public repositories sequentially and records the commit and static checks. It keeps a resumable checkpoint in `runs/repository-audit.json`. Individual dependency installation, behavioral smoke tests, and engine adapters require their respective runtimes and vetted setup steps.
 
-The local NQ and GC archives have now been processed. Both fixed studies reached `no_development_candidate`. The 2024 holdout was reserved and no setup advanced to paper alerts. See [campaign results](runs/ICT_Campaign_Results.md) for the tested variants and exact repository status.
+The local NQ and GC archives have now been processed. Both fixed studies reached `no_development_candidate`. The 2024 holdout was reserved and no setup advanced to paper alerts. See [campaign results](ICT_Campaign_Results.md) for the tested variants and exact repository status.
 
 The current machine's repository checkpoint is `runs/repository-audit-local.json`. To resume its checkout and metadata checks, run `python -B -m ict_research.repositories --checkpoint runs/repository-audit-local.json`. The original `runs/repository-audit.json` records the earlier environment. For the separate sandboxed fixture runner, see the reproduction section of the campaign results.
 
 ## Multi-timeframe edge research
 
-The separate [edge report](runs/ICT_Edge_Research.md) covers 5-minute, 15-minute, 1-hour and 4-hour triggers and the opening-breakout study. The Python environment for these commands requires NumPy and Polars. The result directories record the locked rules, data hashes and execution assumptions.
+The separate [edge report](ICT_Edge_Research.md) covers 5-minute, 15-minute, 1-hour and 4-hour triggers and the opening-breakout study. The Python environment for these commands requires NumPy and Polars. The result directories record the locked rules, data hashes and execution assumptions.
 
 ```powershell
 python -B -m ict_research.multiframe --output runs/mtf-v1

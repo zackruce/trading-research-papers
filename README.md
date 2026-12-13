@@ -4,7 +4,7 @@
 
 <br />
 
-[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-22c55e?style=flat-square&logo=github&logoColor=white)](https://github.com/zackruce/trading-research-papers/releases/tag/v1.0.0)
+[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-22c55e?style=flat-square&logo=github&logoColor=white)](https://github.com/zackruce/trading-research-papers/releases/latest)
 [![Papers](https://img.shields.io/badge/Research_Papers-115-1f6feb?style=flat-square)](#repository-structure--paper-index)
 [![Dataset](https://img.shields.io/badge/Dataset-12.2M_1m_Bars_(2018--2026)-0e8a16?style=flat-square)](#methodology--audit-standards)
 [![Markets](https://img.shields.io/badge/Markets-NQ_%C2%B7_ES_%C2%B7_YM_%C2%B7_GC-5319e7?style=flat-square)](#what-actually-works-vs-what-fails)
@@ -243,7 +243,7 @@ Raw CME/COMEX 1-minute historical data (e.g., Databento `GLBX.MDP3`) is licensed
 
 ## Download & Releases
 
-Download the complete offline archive of all **115 red-team-audited research papers** from **[GitHub Releases (v1.0.0)](https://github.com/zackruce/trading-research-papers/releases/tag/v1.0.0)**:
+Download the complete offline archive of all **115 red-team-audited research papers** from **[GitHub Releases (v1.0.0)](https://github.com/zackruce/trading-research-papers/releases/latest)**:
 
 - **[`trading-research-papers-v1.0.0.zip`](https://github.com/zackruce/trading-research-papers/releases/download/v1.0.0/trading-research-papers-v1.0.0.zip)** (Windows / cross-platform)
 - **[`trading-research-papers-v1.0.0.tar.gz`](https://github.com/zackruce/trading-research-papers/releases/download/v1.0.0/trading-research-papers-v1.0.0.tar.gz)** (macOS / Linux)

@@ -104,13 +104,13 @@ Twenty-three repositories came from the original list. TA-Lib and py-market-prof
 Recomputed **1,920** minute paths with a scalar implementation and checked **68,418,240** classifications against truncated input. Confirmed every supplied annual event row reconciles its favorable, adverse, tied and neither counts and each zone fill has a recorded tap. The daily profile fixture proves two trade histories can share minute OHLCV while yielding different exact points of control.
 
 - [Exact expanded definitions](Expanded_Definitions.md)
-- [Original definitions](Original_Definitions.md)
-- [Detailed annual event outcomes](Detailed_Annual_Results.csv)
-- [Detailed zone lifecycle](Detailed_Zone_Lifecycle.csv)
-- [Every minute interval annual table](All_Interval_Annual.parquet)
-- [Every calendar interval annual table](Calendar_Ladder_Annual.parquet)
-- [Minute and same-contract calendar coverage](Interval_Coverage.csv)
-- [Roll-adjusted calendar coverage](Calendar_Ladder_Coverage.csv)
-- [Daily profile results](Daily_Profile_Annual.csv)
-- [Daily profile identification](Daily_Profile_Identification.csv)
-- [Full project evidence](Repository_Evidence.json)
+- `Original definitions`
+- `Detailed annual event outcomes`
+- `Detailed zone lifecycle`
+- `Every minute interval annual table`
+- `Every calendar interval annual table`
+- `Minute and same-contract calendar coverage`
+- `Roll-adjusted calendar coverage`
+- `Daily profile results`
+- `Daily profile identification`
+- `Full project evidence`
