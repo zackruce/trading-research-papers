@@ -1,0 +1,119 @@
+# Pre-entry participation in the frozen NQ/GC strategy
+
+Each filter uses five completed minutes and a separate 30-minute reference within one contract and exchange session. The true-range controls match funded signal counts as closely as the 2022–24 sample permits. The original market book provides the unfiltered comparison. Micro legs use full-size price proxies. Profit factor is profitable net days divided by losing net days.
+
+The choices frozen through 2024 were {'EOD': 'volume-0.75', 'Intraday': 'volume-0.75'}.
+Retrospective qualifiers were none.
+
+The project has previously examined both evaluation years. Any qualifier needs independent execution replay and an untouched forward sample.
+
+| Phase | Account | Year | Policy | Ticks | Funded leg dates | Passed | Drawdown | Unresolved | Net USD | Daily PF | Fees USD | Slippage USD |
+|---|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Development | EOD | 2022 | market | 2 | 131 | 0/12 | 0 | 0 | 13,028.86 | 1.802 | 915.64 | 1,877.00 |
+| Development | EOD | 2022 | market | 4 | 131 | 0/12 | 0 | 0 | 10,618.86 | 1.616 | 915.64 | 3,754.00 |
+| Development | EOD | 2022 | volume-0.5 | 2 | 131 | 0/12 | 0 | 0 | 13,028.86 | 1.802 | 915.64 | 1,877.00 |
+| Development | EOD | 2022 | volume-0.5 | 4 | 131 | 0/12 | 0 | 0 | 10,618.86 | 1.616 | 915.64 | 3,754.00 |
+| Development | EOD | 2022 | volume-0.75 | 2 | 123 | 0/12 | 0 | 0 | 12,301.44 | 1.782 | 861.56 | 1,773.00 |
+| Development | EOD | 2022 | volume-0.75 | 4 | 123 | 0/12 | 0 | 0 | 9,995.44 | 1.599 | 861.56 | 3,546.00 |
+| Development | EOD | 2022 | volume-1 | 2 | 97 | 0/12 | 0 | 0 | 14,267.04 | 2.216 | 710.96 | 1,417.00 |
+| Development | EOD | 2022 | volume-1 | 4 | 97 | 0/12 | 0 | 0 | 12,278.04 | 1.980 | 710.96 | 2,834.00 |
+| Development | EOD | 2022 | true-range-0.5 | 2 | 131 | 0/12 | 0 | 0 | 13,028.86 | 1.802 | 915.64 | 1,877.00 |
+| Development | EOD | 2022 | true-range-0.5 | 4 | 131 | 0/12 | 0 | 0 | 10,618.86 | 1.616 | 915.64 | 3,754.00 |
+| Development | EOD | 2022 | true-range-0.75 | 2 | 124 | 0/12 | 0 | 0 | 12,036.50 | 1.754 | 870.50 | 1,757.00 |
+| Development | EOD | 2022 | true-range-0.75 | 4 | 124 | 0/12 | 0 | 0 | 9,746.50 | 1.576 | 870.50 | 3,514.00 |
+| Development | EOD | 2022 | true-range-1 | 2 | 99 | 0/12 | 0 | 0 | 12,436.40 | 1.956 | 725.10 | 1,411.00 |
+| Development | EOD | 2022 | true-range-1 | 4 | 99 | 0/12 | 0 | 0 | 10,667.40 | 1.788 | 725.10 | 2,822.00 |
+| Development | Intraday | 2022 | market | 2 | 148 | 0/12 | 0 | 0 | 11,193.36 | 1.532 | 499.64 | 1,091.00 |
+| Development | Intraday | 2022 | market | 4 | 148 | 0/12 | 0 | 0 | 9,103.36 | 1.409 | 499.64 | 2,190.00 |
+| Development | Intraday | 2022 | volume-0.5 | 2 | 148 | 0/12 | 0 | 0 | 11,193.36 | 1.532 | 499.64 | 1,091.00 |
+| Development | Intraday | 2022 | volume-0.5 | 4 | 148 | 0/12 | 0 | 0 | 9,103.36 | 1.409 | 499.64 | 2,190.00 |
+| Development | Intraday | 2022 | volume-0.75 | 2 | 148 | 0/12 | 0 | 0 | 11,193.36 | 1.532 | 499.64 | 1,091.00 |
+| Development | Intraday | 2022 | volume-0.75 | 4 | 148 | 0/12 | 0 | 0 | 9,103.36 | 1.409 | 499.64 | 2,190.00 |
+| Development | Intraday | 2022 | volume-1 | 2 | 141 | 0/12 | 0 | 0 | 10,750.24 | 1.504 | 471.76 | 971.00 |
+| Development | Intraday | 2022 | volume-1 | 4 | 141 | 0/12 | 0 | 0 | 8,760.24 | 1.389 | 471.76 | 1,950.00 |
+| Development | Intraday | 2022 | true-range-0.5 | 2 | 148 | 0/12 | 0 | 0 | 11,193.36 | 1.532 | 499.64 | 1,091.00 |
+| Development | Intraday | 2022 | true-range-0.5 | 4 | 148 | 0/12 | 0 | 0 | 9,103.36 | 1.409 | 499.64 | 2,190.00 |
+| Development | Intraday | 2022 | true-range-0.75 | 2 | 147 | 0/12 | 0 | 0 | 10,636.90 | 1.495 | 496.10 | 1,051.00 |
+| Development | Intraday | 2022 | true-range-0.75 | 4 | 147 | 0/12 | 0 | 0 | 8,586.90 | 1.378 | 496.10 | 2,110.00 |
+| Development | Intraday | 2022 | true-range-1 | 2 | 143 | 0/12 | 0 | 0 | 10,812.30 | 1.509 | 480.70 | 955.00 |
+| Development | Intraday | 2022 | true-range-1 | 4 | 143 | 0/12 | 0 | 0 | 9,038.30 | 1.407 | 480.70 | 1,918.00 |
+| Development | EOD | 2023 | market | 2 | 132 | 0/12 | 1 | 0 | 9,302.26 | 1.383 | 1,347.24 | 2,698.00 |
+| Development | EOD | 2023 | market | 4 | 132 | 0/12 | 1 | 0 | 7,104.26 | 1.281 | 1,347.24 | 5,396.00 |
+| Development | EOD | 2023 | volume-0.5 | 2 | 131 | 0/12 | 0 | 0 | 9,535.80 | 1.396 | 1,343.70 | 2,658.00 |
+| Development | EOD | 2023 | volume-0.5 | 4 | 131 | 0/12 | 1 | 0 | 7,357.80 | 1.294 | 1,343.70 | 5,316.00 |
+| Development | EOD | 2023 | volume-0.75 | 2 | 130 | 0/12 | 0 | 0 | 9,691.00 | 1.405 | 1,338.50 | 2,648.00 |
+| Development | EOD | 2023 | volume-0.75 | 4 | 130 | 0/12 | 1 | 0 | 7,523.00 | 1.302 | 1,338.50 | 5,296.00 |
+| Development | EOD | 2023 | volume-1 | 2 | 111 | 0/12 | 0 | 0 | 8,724.10 | 1.393 | 1,138.40 | 2,230.00 |
+| Development | EOD | 2023 | volume-1 | 4 | 111 | 0/12 | 1 | 0 | 6,974.10 | 1.304 | 1,138.40 | 4,460.00 |
+| Development | EOD | 2023 | true-range-0.5 | 2 | 132 | 0/12 | 1 | 0 | 9,302.26 | 1.383 | 1,347.24 | 2,698.00 |
+| Development | EOD | 2023 | true-range-0.5 | 4 | 132 | 0/12 | 1 | 0 | 7,104.26 | 1.281 | 1,347.24 | 5,396.00 |
+| Development | EOD | 2023 | true-range-0.75 | 2 | 126 | 0/12 | 1 | 0 | 9,605.40 | 1.411 | 1,302.10 | 2,578.00 |
+| Development | EOD | 2023 | true-range-0.75 | 4 | 126 | 0/12 | 1 | 0 | 7,527.40 | 1.310 | 1,302.10 | 5,156.00 |
+| Development | EOD | 2023 | true-range-1 | 2 | 109 | 0/12 | 0 | 0 | 7,515.24 | 1.339 | 1,121.76 | 2,198.00 |
+| Development | EOD | 2023 | true-range-1 | 4 | 109 | 0/12 | 1 | 0 | 5,797.24 | 1.253 | 1,121.76 | 4,396.00 |
+| Development | Intraday | 2023 | market | 2 | 140 | 0/12 | 0 | 0 | 6,188.30 | 1.265 | 696.20 | 1,443.00 |
+| Development | Intraday | 2023 | market | 4 | 140 | 0/12 | 1 | 0 | 5,160.30 | 1.217 | 696.20 | 2,886.00 |
+| Development | Intraday | 2023 | volume-0.5 | 2 | 139 | 0/12 | 0 | 0 | 6,421.84 | 1.278 | 692.66 | 1,403.00 |
+| Development | Intraday | 2023 | volume-0.5 | 4 | 139 | 0/12 | 1 | 0 | 5,413.84 | 1.230 | 692.66 | 2,806.00 |
+| Development | Intraday | 2023 | volume-0.75 | 2 | 139 | 0/12 | 0 | 0 | 6,421.84 | 1.278 | 692.66 | 1,403.00 |
+| Development | Intraday | 2023 | volume-0.75 | 4 | 139 | 0/12 | 1 | 0 | 5,413.84 | 1.230 | 692.66 | 2,806.00 |
+| Development | Intraday | 2023 | volume-1 | 2 | 137 | 0/12 | 0 | 0 | 6,419.54 | 1.279 | 684.96 | 1,355.00 |
+| Development | Intraday | 2023 | volume-1 | 4 | 137 | 0/12 | 1 | 0 | 5,459.54 | 1.233 | 684.96 | 2,710.00 |
+| Development | Intraday | 2023 | true-range-0.5 | 2 | 140 | 0/12 | 0 | 0 | 6,188.30 | 1.265 | 696.20 | 1,443.00 |
+| Development | Intraday | 2023 | true-range-0.5 | 4 | 140 | 0/12 | 1 | 0 | 5,160.30 | 1.217 | 696.20 | 2,886.00 |
+| Development | Intraday | 2023 | true-range-0.75 | 2 | 139 | 0/12 | 0 | 0 | 6,231.84 | 1.268 | 692.66 | 1,403.00 |
+| Development | Intraday | 2023 | true-range-0.75 | 4 | 139 | 0/12 | 1 | 0 | 5,243.84 | 1.221 | 692.66 | 2,806.00 |
+| Development | Intraday | 2023 | true-range-1 | 2 | 136 | 0/12 | 0 | 0 | 7,552.40 | 1.338 | 675.60 | 1,337.00 |
+| Development | Intraday | 2023 | true-range-1 | 4 | 136 | 0/12 | 1 | 0 | 6,597.40 | 1.290 | 675.60 | 2,674.00 |
+| Development | EOD | 2024 | market | 2 | 138 | 1/12 | 0 | 0 | 10,892.90 | 1.482 | 1,268.60 | 2,426.00 |
+| Development | EOD | 2024 | market | 4 | 138 | 1/12 | 0 | 0 | 8,541.90 | 1.356 | 1,268.60 | 4,852.00 |
+| Development | EOD | 2024 | volume-0.5 | 2 | 138 | 1/12 | 0 | 0 | 10,892.90 | 1.482 | 1,268.60 | 2,426.00 |
+| Development | EOD | 2024 | volume-0.5 | 4 | 138 | 1/12 | 0 | 0 | 8,541.90 | 1.356 | 1,268.60 | 4,852.00 |
+| Development | EOD | 2024 | volume-0.75 | 2 | 132 | 1/12 | 0 | 0 | 11,263.72 | 1.527 | 1,229.28 | 2,284.00 |
+| Development | EOD | 2024 | volume-0.75 | 4 | 132 | 1/12 | 0 | 0 | 9,024.72 | 1.399 | 1,229.28 | 4,568.00 |
+| Development | EOD | 2024 | volume-1 | 2 | 115 | 1/12 | 0 | 0 | 9,210.90 | 1.446 | 1,081.60 | 2,000.00 |
+| Development | EOD | 2024 | volume-1 | 4 | 115 | 1/12 | 0 | 0 | 7,255.90 | 1.333 | 1,081.60 | 4,000.00 |
+| Development | EOD | 2024 | true-range-0.5 | 2 | 137 | 1/12 | 0 | 0 | 10,936.44 | 1.485 | 1,265.06 | 2,386.00 |
+| Development | EOD | 2024 | true-range-0.5 | 4 | 137 | 1/12 | 0 | 0 | 8,625.44 | 1.361 | 1,265.06 | 4,772.00 |
+| Development | EOD | 2024 | true-range-0.75 | 2 | 135 | 1/12 | 0 | 0 | 11,748.12 | 1.540 | 1,247.38 | 2,352.00 |
+| Development | EOD | 2024 | true-range-0.75 | 4 | 135 | 1/12 | 0 | 0 | 9,461.12 | 1.410 | 1,247.38 | 4,704.00 |
+| Development | EOD | 2024 | true-range-1 | 2 | 114 | 1/12 | 0 | 0 | 7,993.92 | 1.390 | 1,068.08 | 1,982.00 |
+| Development | EOD | 2024 | true-range-1 | 4 | 114 | 1/12 | 0 | 0 | 6,048.92 | 1.279 | 1,068.08 | 3,964.00 |
+| Development | Intraday | 2024 | market | 2 | 134 | 1/12 | 1 | 0 | 13,924.60 | 1.639 | 561.40 | 1,062.00 |
+| Development | Intraday | 2024 | market | 4 | 134 | 1/12 | 1 | 0 | 11,711.60 | 1.505 | 561.40 | 2,124.00 |
+| Development | Intraday | 2024 | volume-0.5 | 2 | 134 | 1/12 | 1 | 0 | 13,924.60 | 1.639 | 561.40 | 1,062.00 |
+| Development | Intraday | 2024 | volume-0.5 | 4 | 134 | 1/12 | 1 | 0 | 11,711.60 | 1.505 | 561.40 | 2,124.00 |
+| Development | Intraday | 2024 | volume-0.75 | 2 | 132 | 1/12 | 0 | 0 | 14,201.68 | 1.660 | 554.32 | 982.00 |
+| Development | Intraday | 2024 | volume-0.75 | 4 | 132 | 1/12 | 0 | 0 | 12,048.68 | 1.527 | 554.32 | 1,964.00 |
+| Development | Intraday | 2024 | volume-1 | 2 | 130 | 1/12 | 0 | 0 | 14,152.00 | 1.658 | 546.00 | 966.00 |
+| Development | Intraday | 2024 | volume-1 | 4 | 130 | 1/12 | 0 | 0 | 12,015.00 | 1.525 | 546.00 | 1,932.00 |
+| Development | Intraday | 2024 | true-range-0.5 | 2 | 133 | 1/12 | 1 | 0 | 13,968.14 | 1.642 | 557.86 | 1,022.00 |
+| Development | Intraday | 2024 | true-range-0.5 | 4 | 133 | 1/12 | 1 | 0 | 11,795.14 | 1.510 | 557.86 | 2,044.00 |
+| Development | Intraday | 2024 | true-range-0.75 | 2 | 133 | 1/12 | 1 | 0 | 13,968.14 | 1.642 | 557.86 | 1,022.00 |
+| Development | Intraday | 2024 | true-range-0.75 | 4 | 133 | 1/12 | 1 | 0 | 11,795.14 | 1.510 | 557.86 | 2,044.00 |
+| Development | Intraday | 2024 | true-range-1 | 2 | 128 | 1/12 | 0 | 0 | 14,308.36 | 1.665 | 536.64 | 948.00 |
+| Development | Intraday | 2024 | true-range-1 | 4 | 128 | 1/12 | 0 | 0 | 12,189.36 | 1.533 | 536.64 | 1,896.00 |
+| Retrospective | EOD | 2025 | market | 2 | 129 | 0/12 | 1 | 0 | 2,067.32 | 1.091 | 953.68 | 1,817.00 |
+| Retrospective | EOD | 2025 | market | 4 | 129 | 0/12 | 1 | 0 | 538.32 | 1.023 | 953.68 | 3,634.00 |
+| Retrospective | EOD | 2025 | volume-0.75 | 2 | 126 | 0/12 | 1 | 0 | 1,905.16 | 1.085 | 931.84 | 1,775.00 |
+| Retrospective | EOD | 2025 | volume-0.75 | 4 | 126 | 0/12 | 1 | 0 | 418.16 | 1.018 | 931.84 | 3,550.00 |
+| Retrospective | EOD | 2025 | true-range-0.75 | 2 | 120 | 0/12 | 0 | 0 | 2,702.58 | 1.127 | 881.92 | 1,679.00 |
+| Retrospective | EOD | 2025 | true-range-0.75 | 4 | 120 | 0/12 | 1 | 0 | 1,303.58 | 1.060 | 881.92 | 3,358.00 |
+| Retrospective | Intraday | 2025 | market | 2 | 142 | 0/12 | 1 | 0 | 3,971.92 | 1.150 | 522.08 | 941.00 |
+| Retrospective | Intraday | 2025 | market | 4 | 142 | 0/12 | 1 | 0 | 3,331.92 | 1.124 | 522.08 | 1,882.00 |
+| Retrospective | Intraday | 2025 | volume-0.75 | 2 | 142 | 0/12 | 1 | 0 | 3,971.92 | 1.150 | 522.08 | 941.00 |
+| Retrospective | Intraday | 2025 | volume-0.75 | 4 | 142 | 0/12 | 1 | 0 | 3,331.92 | 1.124 | 522.08 | 1,882.00 |
+| Retrospective | Intraday | 2025 | true-range-0.75 | 2 | 141 | 0/12 | 1 | 0 | 3,924.08 | 1.148 | 517.92 | 933.00 |
+| Retrospective | Intraday | 2025 | true-range-0.75 | 4 | 141 | 0/12 | 1 | 0 | 3,292.08 | 1.123 | 517.92 | 1,866.00 |
+| Retrospective | EOD | 2026 | market | 2 | 124 | 0/10 | 0 | 0 | -1,356.06 | 0.925 | 534.56 | 1,018.00 |
+| Retrospective | EOD | 2026 | market | 4 | 124 | 0/10 | 0 | 0 | -2,276.06 | 0.878 | 534.56 | 2,036.00 |
+| Retrospective | EOD | 2026 | volume-0.75 | 2 | 116 | 0/10 | 0 | 0 | -1,733.36 | 0.902 | 503.36 | 958.00 |
+| Retrospective | EOD | 2026 | volume-0.75 | 4 | 116 | 0/10 | 0 | 0 | -2,593.36 | 0.856 | 503.36 | 1,916.00 |
+| Retrospective | EOD | 2026 | true-range-0.75 | 2 | 110 | 0/10 | 0 | 0 | -1,768.06 | 0.896 | 482.56 | 918.00 |
+| Retrospective | EOD | 2026 | true-range-0.75 | 4 | 110 | 0/10 | 0 | 0 | -2,590.06 | 0.852 | 482.56 | 1,836.00 |
+| Retrospective | Intraday | 2026 | market | 2 | 161 | 0/10 | 1 | 0 | 2,007.14 | 1.077 | 399.36 | 731.00 |
+| Retrospective | Intraday | 2026 | market | 4 | 161 | 0/10 | 2 | 0 | 1,476.14 | 1.056 | 399.36 | 1,462.00 |
+| Retrospective | Intraday | 2026 | volume-0.75 | 2 | 159 | 0/10 | 1 | 0 | 1,566.50 | 1.059 | 390.00 | 713.00 |
+| Retrospective | Intraday | 2026 | volume-0.75 | 4 | 159 | 0/10 | 2 | 0 | 1,053.50 | 1.039 | 390.00 | 1,426.00 |
+| Retrospective | Intraday | 2026 | true-range-0.75 | 2 | 160 | 0/10 | 1 | 0 | 1,731.26 | 1.065 | 396.24 | 725.00 |
+| Retrospective | Intraday | 2026 | true-range-0.75 | 4 | 160 | 0/10 | 2 | 0 | 1,206.26 | 1.045 | 396.24 | 1,450.00 |

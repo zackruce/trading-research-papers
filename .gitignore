@@ -1,0 +1,46 @@
+# Raw market data & archives (never commit proprietary data)
+*.parquet
+*.csv
+*.tsv
+*.dbn
+*.dbn.zst
+*.zst
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.h5
+*.hdf5
+*.feather
+data/
+runs/
+
+# Secrets, keys, and local environment files
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*secret*
+*credential*
+*token*
+databento*.json
+kaggle.json
+
+# Python / notebooks / build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp

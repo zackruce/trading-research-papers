@@ -1,0 +1,119 @@
+# Early exits when a trade fails to make progress
+
+The frozen NQ/GC book keeps its entry, sizing, stop, target and original deadline. Each conditional exit looks for at least one qualifying close by minute five or ten. The paired clock exits at the same offset regardless of prior closes. Both retain resting-order priority. Micro legs use full-size price proxies.
+
+Development ended in 2024. Frozen choices were {'EOD': 'progress-10m-0.25R', 'Intraday': 'progress-10m-0.25R'}.
+Retrospective qualifiers were none.
+
+Profit factor uses daily net results. Costs include modeled book fills across the period.
+
+| Period | Account | Year | Policy | Ticks | Passes | Drawdowns | Unresolved | Early exits | Net USD | Daily PF | Fees USD | Slippage USD |
+|---|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Development | EOD | 2022 | original-bracket | 2 | 0/12 | 0 | 0 | 0 | 13,028.86 | 1.802 | 915.64 | 1,877.00 |
+| Development | EOD | 2022 | original-bracket | 4 | 0/12 | 0 | 0 | 0 | 10,618.86 | 1.616 | 915.64 | 3,754.00 |
+| Development | EOD | 2022 | progress-5m-0.25R | 2 | 0/12 | 0 | 0 | 89 | 8,609.86 | 1.748 | 915.64 | 1,893.00 |
+| Development | EOD | 2022 | progress-5m-0.25R | 4 | 0/12 | 0 | 0 | 92 | 6,219.86 | 1.495 | 915.64 | 3,786.00 |
+| Development | EOD | 2022 | progress-5m-0.5R | 2 | 0/12 | 0 | 0 | 109 | 6,034.36 | 1.531 | 915.64 | 1,893.00 |
+| Development | EOD | 2022 | progress-5m-0.5R | 4 | 0/12 | 0 | 0 | 109 | 4,258.36 | 1.344 | 915.64 | 3,786.00 |
+| Development | EOD | 2022 | progress-10m-0.25R | 2 | 0/12 | 0 | 0 | 73 | 9,833.86 | 1.696 | 915.64 | 1,893.00 |
+| Development | EOD | 2022 | progress-10m-0.25R | 4 | 0/12 | 0 | 0 | 76 | 7,529.36 | 1.489 | 915.64 | 3,786.00 |
+| Development | EOD | 2022 | progress-10m-0.5R | 2 | 0/12 | 0 | 0 | 93 | 10,808.36 | 1.844 | 915.64 | 1,893.00 |
+| Development | EOD | 2022 | progress-10m-0.5R | 4 | 0/12 | 0 | 0 | 99 | 7,365.36 | 1.541 | 915.64 | 3,786.00 |
+| Development | EOD | 2022 | clock-5m | 2 | 0/12 | 0 | 0 | 124 | 3,136.86 | 1.288 | 915.64 | 1,941.00 |
+| Development | EOD | 2022 | clock-5m | 4 | 0/12 | 0 | 0 | 124 | 1,257.86 | 1.106 | 915.64 | 3,882.00 |
+| Development | EOD | 2022 | clock-10m | 2 | 0/12 | 0 | 0 | 123 | 4,799.86 | 1.399 | 915.64 | 1,933.00 |
+| Development | EOD | 2022 | clock-10m | 4 | 0/12 | 0 | 0 | 123 | 2,936.86 | 1.226 | 915.64 | 3,866.00 |
+| Development | Intraday | 2022 | original-bracket | 2 | 0/12 | 0 | 0 | 0 | 11,193.36 | 1.532 | 499.64 | 1,091.00 |
+| Development | Intraday | 2022 | original-bracket | 4 | 0/12 | 0 | 0 | 0 | 9,103.36 | 1.409 | 499.64 | 2,190.00 |
+| Development | Intraday | 2022 | progress-5m-0.25R | 2 | 0/12 | 0 | 0 | 83 | 5,701.36 | 1.383 | 499.64 | 1,111.00 |
+| Development | Intraday | 2022 | progress-5m-0.25R | 4 | 0/12 | 0 | 0 | 83 | 4,635.36 | 1.303 | 499.64 | 2,230.00 |
+| Development | Intraday | 2022 | progress-5m-0.5R | 2 | 0/12 | 0 | 0 | 116 | 4,158.86 | 1.374 | 499.64 | 1,128.00 |
+| Development | Intraday | 2022 | progress-5m-0.5R | 4 | 0/12 | 0 | 0 | 116 | 3,563.86 | 1.310 | 499.64 | 2,256.00 |
+| Development | Intraday | 2022 | progress-10m-0.25R | 2 | 0/12 | 0 | 0 | 48 | 10,230.86 | 1.546 | 499.64 | 1,091.00 |
+| Development | Intraday | 2022 | progress-10m-0.25R | 4 | 0/12 | 0 | 0 | 51 | 8,502.36 | 1.441 | 499.64 | 2,190.00 |
+| Development | Intraday | 2022 | progress-10m-0.5R | 2 | 0/12 | 0 | 0 | 83 | 11,286.86 | 1.812 | 499.64 | 1,098.00 |
+| Development | Intraday | 2022 | progress-10m-0.5R | 4 | 0/12 | 0 | 0 | 84 | 10,099.86 | 1.705 | 499.64 | 2,204.00 |
+| Development | Intraday | 2022 | clock-5m | 2 | 0/12 | 0 | 0 | 145 | 243.86 | 1.026 | 499.64 | 1,160.00 |
+| Development | Intraday | 2022 | clock-5m | 4 | 0/12 | 0 | 0 | 144 | -941.14 | 0.906 | 499.64 | 2,320.00 |
+| Development | Intraday | 2022 | clock-10m | 2 | 0/12 | 0 | 0 | 136 | 4,582.86 | 1.423 | 499.64 | 1,160.00 |
+| Development | Intraday | 2022 | clock-10m | 4 | 0/12 | 0 | 0 | 136 | 3,466.86 | 1.303 | 499.64 | 2,320.00 |
+| Development | EOD | 2023 | original-bracket | 2 | 0/12 | 1 | 0 | 0 | 9,302.26 | 1.383 | 1,347.24 | 2,698.00 |
+| Development | EOD | 2023 | original-bracket | 4 | 0/12 | 1 | 0 | 0 | 7,104.26 | 1.281 | 1,347.24 | 5,396.00 |
+| Development | EOD | 2023 | progress-5m-0.25R | 2 | 0/12 | 0 | 0 | 74 | 2,732.26 | 1.137 | 1,347.24 | 2,730.00 |
+| Development | EOD | 2023 | progress-5m-0.25R | 4 | 0/12 | 0 | 0 | 76 | -740.74 | 0.965 | 1,347.24 | 5,460.00 |
+| Development | EOD | 2023 | progress-5m-0.5R | 2 | 0/12 | 0 | 0 | 94 | -3,570.74 | 0.815 | 1,347.24 | 2,750.00 |
+| Development | EOD | 2023 | progress-5m-0.5R | 4 | 0/12 | 0 | 0 | 93 | -6,236.74 | 0.703 | 1,347.24 | 5,500.00 |
+| Development | EOD | 2023 | progress-10m-0.25R | 2 | 0/12 | 0 | 0 | 51 | 8,153.76 | 1.378 | 1,347.24 | 2,698.00 |
+| Development | EOD | 2023 | progress-10m-0.25R | 4 | 0/12 | 0 | 0 | 52 | 5,705.26 | 1.252 | 1,347.24 | 5,396.00 |
+| Development | EOD | 2023 | progress-10m-0.5R | 2 | 0/12 | 0 | 0 | 78 | 5,755.26 | 1.283 | 1,347.24 | 2,698.00 |
+| Development | EOD | 2023 | progress-10m-0.5R | 4 | 0/12 | 0 | 0 | 76 | 3,128.26 | 1.143 | 1,347.24 | 5,396.00 |
+| Development | EOD | 2023 | clock-5m | 2 | 0/12 | 0 | 0 | 114 | -6,066.74 | 0.645 | 1,347.24 | 2,761.00 |
+| Development | EOD | 2023 | clock-5m | 4 | 0/12 | 0 | 0 | 113 | -8,800.74 | 0.533 | 1,347.24 | 5,522.00 |
+| Development | EOD | 2023 | clock-10m | 2 | 0/12 | 0 | 0 | 110 | 101.26 | 1.005 | 1,347.24 | 2,741.00 |
+| Development | EOD | 2023 | clock-10m | 4 | 0/12 | 0 | 0 | 108 | -2,644.74 | 0.869 | 1,347.24 | 5,482.00 |
+| Development | Intraday | 2023 | original-bracket | 2 | 0/12 | 0 | 0 | 0 | 6,188.30 | 1.265 | 696.20 | 1,443.00 |
+| Development | Intraday | 2023 | original-bracket | 4 | 0/12 | 1 | 0 | 0 | 5,160.30 | 1.217 | 696.20 | 2,886.00 |
+| Development | Intraday | 2023 | progress-5m-0.25R | 2 | 0/12 | 0 | 0 | 83 | 2,068.80 | 1.128 | 696.20 | 1,490.00 |
+| Development | Intraday | 2023 | progress-5m-0.25R | 4 | 0/12 | 0 | 0 | 85 | 755.80 | 1.045 | 696.20 | 2,980.00 |
+| Development | Intraday | 2023 | progress-5m-0.5R | 2 | 0/12 | 0 | 0 | 111 | -1,523.70 | 0.873 | 696.20 | 1,516.00 |
+| Development | Intraday | 2023 | progress-5m-0.5R | 4 | 0/12 | 0 | 0 | 112 | -2,882.70 | 0.776 | 696.20 | 3,032.00 |
+| Development | Intraday | 2023 | progress-10m-0.25R | 2 | 0/12 | 0 | 0 | 49 | 2,320.80 | 1.107 | 696.20 | 1,453.00 |
+| Development | Intraday | 2023 | progress-10m-0.25R | 4 | 0/12 | 0 | 0 | 50 | 689.80 | 1.031 | 696.20 | 2,906.00 |
+| Development | Intraday | 2023 | progress-10m-0.5R | 2 | 0/12 | 0 | 0 | 82 | -886.20 | 0.949 | 696.20 | 1,475.00 |
+| Development | Intraday | 2023 | progress-10m-0.5R | 4 | 0/12 | 0 | 0 | 82 | -2,157.20 | 0.882 | 696.20 | 2,950.00 |
+| Development | Intraday | 2023 | clock-5m | 2 | 0/12 | 0 | 0 | 134 | -1,695.70 | 0.835 | 696.20 | 1,538.00 |
+| Development | Intraday | 2023 | clock-5m | 4 | 0/12 | 0 | 0 | 134 | -3,200.70 | 0.713 | 696.20 | 3,076.00 |
+| Development | Intraday | 2023 | clock-10m | 2 | 0/12 | 0 | 0 | 125 | 1,066.80 | 1.086 | 696.20 | 1,512.00 |
+| Development | Intraday | 2023 | clock-10m | 4 | 0/12 | 0 | 0 | 125 | -348.20 | 0.973 | 696.20 | 3,024.00 |
+| Development | EOD | 2024 | original-bracket | 2 | 1/12 | 0 | 0 | 0 | 10,892.90 | 1.482 | 1,268.60 | 2,426.00 |
+| Development | EOD | 2024 | original-bracket | 4 | 1/12 | 0 | 0 | 0 | 8,541.90 | 1.356 | 1,268.60 | 4,852.00 |
+| Development | EOD | 2024 | progress-5m-0.25R | 2 | 1/12 | 0 | 0 | 61 | 13,217.90 | 1.764 | 1,268.60 | 2,426.00 |
+| Development | EOD | 2024 | progress-5m-0.25R | 4 | 1/12 | 0 | 0 | 64 | 11,181.40 | 1.603 | 1,268.60 | 4,852.00 |
+| Development | EOD | 2024 | progress-5m-0.5R | 2 | 0/12 | 0 | 0 | 92 | 11,023.40 | 1.748 | 1,268.60 | 2,432.00 |
+| Development | EOD | 2024 | progress-5m-0.5R | 4 | 0/12 | 0 | 0 | 92 | 8,474.40 | 1.521 | 1,268.60 | 4,864.00 |
+| Development | EOD | 2024 | progress-10m-0.25R | 2 | 1/12 | 0 | 0 | 45 | 12,512.90 | 1.637 | 1,268.60 | 2,426.00 |
+| Development | EOD | 2024 | progress-10m-0.25R | 4 | 1/12 | 0 | 0 | 47 | 10,416.40 | 1.498 | 1,268.60 | 4,852.00 |
+| Development | EOD | 2024 | progress-10m-0.5R | 2 | 1/12 | 0 | 0 | 70 | 13,247.90 | 1.761 | 1,268.60 | 2,426.00 |
+| Development | EOD | 2024 | progress-10m-0.5R | 4 | 1/12 | 0 | 0 | 70 | 10,779.90 | 1.571 | 1,268.60 | 4,852.00 |
+| Development | EOD | 2024 | clock-5m | 2 | 0/12 | 0 | 0 | 131 | 8,420.40 | 1.683 | 1,268.60 | 2,506.00 |
+| Development | EOD | 2024 | clock-5m | 4 | 0/12 | 0 | 0 | 131 | 5,982.40 | 1.446 | 1,268.60 | 5,012.00 |
+| Development | EOD | 2024 | clock-10m | 2 | 0/12 | 0 | 0 | 122 | 7,777.40 | 1.495 | 1,268.60 | 2,494.00 |
+| Development | EOD | 2024 | clock-10m | 4 | 0/12 | 0 | 0 | 122 | 5,446.40 | 1.325 | 1,268.60 | 4,988.00 |
+| Development | Intraday | 2024 | original-bracket | 2 | 1/12 | 1 | 0 | 0 | 13,924.60 | 1.639 | 561.40 | 1,062.00 |
+| Development | Intraday | 2024 | original-bracket | 4 | 1/12 | 1 | 0 | 0 | 11,711.60 | 1.505 | 561.40 | 2,124.00 |
+| Development | Intraday | 2024 | progress-5m-0.25R | 2 | 0/12 | 0 | 0 | 69 | 7,492.10 | 1.473 | 561.40 | 1,077.00 |
+| Development | Intraday | 2024 | progress-5m-0.25R | 4 | 0/12 | 0 | 0 | 71 | 6,288.60 | 1.381 | 561.40 | 2,154.00 |
+| Development | Intraday | 2024 | progress-5m-0.5R | 2 | 0/12 | 0 | 0 | 99 | 3,255.10 | 1.257 | 561.40 | 1,107.00 |
+| Development | Intraday | 2024 | progress-5m-0.5R | 4 | 0/12 | 0 | 0 | 101 | 1,720.10 | 1.131 | 561.40 | 2,220.00 |
+| Development | Intraday | 2024 | progress-10m-0.25R | 2 | 0/12 | 0 | 0 | 44 | 10,592.60 | 1.550 | 561.40 | 1,068.00 |
+| Development | Intraday | 2024 | progress-10m-0.25R | 4 | 0/12 | 0 | 0 | 45 | 9,144.10 | 1.456 | 561.40 | 2,136.00 |
+| Development | Intraday | 2024 | progress-10m-0.5R | 2 | 0/12 | 0 | 0 | 79 | 5,950.60 | 1.383 | 561.40 | 1,093.00 |
+| Development | Intraday | 2024 | progress-10m-0.5R | 4 | 0/12 | 0 | 0 | 80 | 5,593.10 | 1.353 | 561.40 | 2,186.00 |
+| Development | Intraday | 2024 | clock-5m | 2 | 0/12 | 0 | 0 | 124 | -1,029.40 | 0.902 | 561.40 | 1,146.00 |
+| Development | Intraday | 2024 | clock-5m | 4 | 0/12 | 0 | 0 | 124 | -2,129.40 | 0.808 | 561.40 | 2,292.00 |
+| Development | Intraday | 2024 | clock-10m | 2 | 0/12 | 0 | 0 | 120 | 1,104.60 | 1.091 | 561.40 | 1,140.00 |
+| Development | Intraday | 2024 | clock-10m | 4 | 0/12 | 0 | 0 | 119 | -243.90 | 0.981 | 561.40 | 2,280.00 |
+| Retrospective | EOD | 2025 | original-bracket | 2 | 0/12 | 1 | 0 | 0 | 2,067.32 | 1.091 | 953.68 | 1,817.00 |
+| Retrospective | EOD | 2025 | original-bracket | 4 | 0/12 | 1 | 0 | 0 | 538.32 | 1.023 | 953.68 | 3,634.00 |
+| Retrospective | EOD | 2025 | progress-10m-0.25R | 2 | 0/12 | 0 | 0 | 72 | -1,852.68 | 0.904 | 953.68 | 1,817.00 |
+| Retrospective | EOD | 2025 | progress-10m-0.25R | 4 | 0/12 | 0 | 0 | 73 | -3,561.68 | 0.826 | 953.68 | 3,634.00 |
+| Retrospective | EOD | 2025 | clock-10m | 2 | 0/12 | 0 | 0 | 114 | -3,458.68 | 0.800 | 953.68 | 1,817.00 |
+| Retrospective | EOD | 2025 | clock-10m | 4 | 0/12 | 0 | 0 | 114 | -5,160.68 | 0.718 | 953.68 | 3,634.00 |
+| Retrospective | Intraday | 2025 | original-bracket | 2 | 0/12 | 1 | 0 | 0 | 3,971.92 | 1.150 | 522.08 | 941.00 |
+| Retrospective | Intraday | 2025 | original-bracket | 4 | 0/12 | 1 | 0 | 0 | 3,331.92 | 1.124 | 522.08 | 1,882.00 |
+| Retrospective | Intraday | 2025 | progress-10m-0.25R | 2 | 0/12 | 1 | 0 | 39 | 4,979.92 | 1.218 | 522.08 | 941.00 |
+| Retrospective | Intraday | 2025 | progress-10m-0.25R | 4 | 0/12 | 1 | 0 | 39 | 4,282.92 | 1.184 | 522.08 | 1,882.00 |
+| Retrospective | Intraday | 2025 | clock-10m | 2 | 0/12 | 0 | 0 | 113 | 4,241.92 | 1.284 | 522.08 | 984.00 |
+| Retrospective | Intraday | 2025 | clock-10m | 4 | 0/12 | 0 | 0 | 113 | 3,381.92 | 1.221 | 522.08 | 1,968.00 |
+| Retrospective | EOD | 2026 | original-bracket | 2 | 0/10 | 0 | 0 | 0 | -1,356.06 | 0.925 | 534.56 | 1,018.00 |
+| Retrospective | EOD | 2026 | original-bracket | 4 | 0/10 | 0 | 0 | 0 | -2,276.06 | 0.878 | 534.56 | 2,036.00 |
+| Retrospective | EOD | 2026 | progress-10m-0.25R | 2 | 0/10 | 0 | 0 | 67 | -2,764.56 | 0.825 | 534.56 | 1,018.00 |
+| Retrospective | EOD | 2026 | progress-10m-0.25R | 4 | 0/10 | 0 | 0 | 68 | -3,709.56 | 0.774 | 534.56 | 2,036.00 |
+| Retrospective | EOD | 2026 | clock-10m | 2 | 0/10 | 0 | 0 | 115 | -4,450.56 | 0.686 | 534.56 | 1,028.00 |
+| Retrospective | EOD | 2026 | clock-10m | 4 | 0/10 | 0 | 0 | 115 | -5,439.56 | 0.631 | 534.56 | 2,056.00 |
+| Retrospective | Intraday | 2026 | original-bracket | 2 | 0/10 | 1 | 0 | 0 | 2,007.14 | 1.077 | 399.36 | 731.00 |
+| Retrospective | Intraday | 2026 | original-bracket | 4 | 0/10 | 2 | 0 | 0 | 1,476.14 | 1.056 | 399.36 | 1,462.00 |
+| Retrospective | Intraday | 2026 | progress-10m-0.25R | 2 | 0/10 | 1 | 0 | 58 | 1,054.14 | 1.048 | 399.36 | 735.00 |
+| Retrospective | Intraday | 2026 | progress-10m-0.25R | 4 | 0/10 | 1 | 0 | 57 | 338.14 | 1.015 | 399.36 | 1,470.00 |
+| Retrospective | Intraday | 2026 | clock-10m | 2 | 0/10 | 0 | 0 | 139 | -2,536.36 | 0.839 | 399.36 | 767.00 |
+| Retrospective | Intraday | 2026 | clock-10m | 4 | 0/10 | 0 | 0 | 137 | -3,631.36 | 0.780 | 399.36 | 1,534.00 |
