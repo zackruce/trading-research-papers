@@ -55,6 +55,25 @@ Every claim in these **115 empirical research papers** is tested across **9 year
 
 </div>
 
+<details>
+<summary><strong>Expand Verified Edge Breakdown — Why These 3 Structural Families Survived (2018–2026)</strong></summary>
+
+- **NQ 5-Engine Portfolio (`UPG_5Eng_InvVol_DEV`):** Combines low-correlation intraday &amp; overnight regimes (St. Gallen NoiseBand, Joop 5m Trail, Overnight Red-Day Long, Daily ZScore5 MR, WideYest 10:01–12:00 ET). Holds up under `4t` RT slippage (Sh **1.90**) and `+1m` delay (Sh **2.06**) across **9/9 positive years** — see [`ALGOVIBES_2026_RESEARCH_REPORT.md`](papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md).
+- **Cross-Market Daily Mean Reversion (`ES`, `YM`, `GC`):** Low-turnover Daily IBS, RSI2, and 2-Down RTH Rebound strategies avoid intraday commission drag, exhibit a **36/36** parameter plateau, and correlate only `+0.003` to `+0.056` with NQ — lifting combined 4-market `2t` OOS Sharpe from **2.28 → 2.80** and cutting MaxDD by **-20.7%** — see [`V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md`](papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md).
+- **Micro-Sized Prop-Firm Risk Control (`MNQ` + Causal ATR14):** Replaces fixed full-size `NQ` contracts with volatility-targeted `MNQ` sizing to survive Apex trailing drawdowns — see [`APEX_BRIDGE_AND_RUNNER_REPORT.md`](papers/04-algovibes-2026-and-cross-market/APEX_BRIDGE_AND_RUNNER_REPORT.md).
+
+</details>
+
+<details>
+<summary><strong>Expand Red-Team Failure &amp; Quarantine Breakdown — What Failed Under Real Friction &amp; OOS</strong></summary>
+
+- **0 / 83 Mechanical ICT / SMC Patterns:** FVG, Order Blocks, BOS/MSS, Liquidity Sweeps, and Killzones tested across `4.6M` 1m bars and `73.5M` event rows failed cross-market 5m repeatability — see [`ICT_Terminology_Audit.md`](papers/02-ict-and-market-physics-audits/ICT_Terminology_Audit.md).
+- **0 / 51 Intraday ICT &amp; VWAP Designs on ES / YM / GC:** Thin per-trade gross expectancy is wiped out by realistic `2t`/`4t` slippage and CME fees — see [`V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md`](papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md).
+- **94.76% Noise in Market Physics Encyclopedia:** Only **12 / 2,499** cells cleared Benjamini-Hochberg FDR (`q <= 0.05`) against direction-matched random nulls — see [`Market_Physics_Encyclopedia_Clean_2018_2026.md`](papers/02-ict-and-market-physics-audits/Market_Physics_Encyclopedia_Clean_2018_2026.md).
+- **Permanent Quarantines:** `K1_GapAlign_15mDisplace` (345,600-trial winner's curse), Seline London Reversal (post-hoc snooping), and `E6` Partials are permanently quarantined — see [`MASTER_RED_TEAM_AUDIT_AND_FIXES.md`](papers/03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md).
+
+</details>
+
 ---
 
 ## Headline Scorecard
@@ -133,7 +152,8 @@ trading-research-papers/
 ├── AGENTS.md                                          # Dedicated operating & verification guide for AI agents
 ├── llms.txt                                           # Machine-readable summary & index for AI search engines
 ├── assets/
-│   └── banner.svg                                     # Custom repository hero graphic
+│   ├── banner.svg                                     # Animated repository hero banner
+│   └── charts/                                        # Animated verdicts, dataset & Sharpe SVG charts
 ├── LICENSE                                            # MIT License
 ├── .gitignore                                         # Blocks raw market data, secrets, and local artifacts
 └── papers/
@@ -143,6 +163,19 @@ trading-research-papers/
     ├── 04-algovibes-2026-and-cross-market/            # 3 flagship papers: v10 Algovibes, Apex bridge, v11 diversification
     └── 05-apex-evaluation-studies/                    # 7 core Apex studies + 82 continuous experiment reports
 ```
+
+<details open>
+<summary><strong>Quick-Filter Paper Navigator — Jump by Market or Research Topic</strong></summary>
+
+| Filter / Focus | Primary Markets | Recommended Starting Papers |
+| :--- | :---: | :--- |
+| **Verified NQ Portfolio (`v10`)** | `NQ` / `MNQ` | [`ALGOVIBES_2026_RESEARCH_REPORT.md`](papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md) · [`Research_Paper_Trade_Journal_v3.md`](papers/03-strategy-lab-and-red-team-audits/Research_Paper_Trade_Journal_v3.md) |
+| **Cross-Market Diversifiers (`v11`)** | `ES` · `YM` · `GC` | [`V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md`](papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md) · [`V9_UNTOUCHED_ES_YM_REPORT.md`](papers/03-strategy-lab-and-red-team-audits/V9_UNTOUCHED_ES_YM_REPORT.md) |
+| **ICT / SMC &amp; Market Physics Audits** | `NQ` · `GC` | [`ICT_Terminology_Audit.md`](papers/02-ict-and-market-physics-audits/ICT_Terminology_Audit.md) · [`Market_Physics_Encyclopedia_Clean_2018_2026.md`](papers/02-ict-and-market-physics-audits/Market_Physics_Encyclopedia_Clean_2018_2026.md) |
+| **Prop-Firm / Apex &amp; Monte Carlo** | `MNQ` / `NQ` | [`APEX_BRIDGE_AND_RUNNER_REPORT.md`](papers/04-algovibes-2026-and-cross-market/APEX_BRIDGE_AND_RUNNER_REPORT.md) · [`Apex_100K_Verdict.md`](papers/05-apex-evaluation-studies/Apex_100K_Verdict.md) · [`START_TODAY_PLAYBOOK.md`](papers/03-strategy-lab-and-red-team-audits/START_TODAY_PLAYBOOK.md) |
+| **Forensic Red-Team &amp; Quarantines** | All | [`MASTER_RED_TEAM_AUDIT_AND_FIXES.md`](papers/03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md) · [`v6_kaggle_quant_RED_TEAM_QUARANTINE.md`](papers/03-strategy-lab-and-red-team-audits/v6_kaggle_quant_RED_TEAM_QUARANTINE.md) · [`v7_seline_reversal_RED_TEAM_QUARANTINE.md`](papers/03-strategy-lab-and-red-team-audits/v7_seline_reversal_RED_TEAM_QUARANTINE.md) |
+
+</details>
 
 ### 04. Flagship 2026 `@Algovibes` & Cross-Market Studies (`papers/04-algovibes-2026-and-cross-market/`)
 | Paper | Summary |
@@ -222,23 +255,42 @@ Every flagship and remediated study (`v2`–`v11`) enforces these non-negotiable
 
 ## Frequently Asked Questions (FAQ)
 
-### What futures trading strategies actually work out-of-sample?
+<details>
+<summary><strong>What futures trading strategies actually work out-of-sample?</strong></summary>
+
 Two distinct structural families survived full 2018–2026 red-team audits, `2t`/`4t` slippage, and untouched 2024–2026 OOS holdout:
 1. **Volatility- & overnight-regime-aligned NQ momentum/mean-reversion** (`UPG_5Eng_InvVol_DEV`: St. Gallen NoiseBand, Joop 5m Trail, Overnight Red-Day Long, Daily ZScore5 MR, and WideYest 10:01–12:00 ET), achieving `1t` Sharpe `2.17` and `4t` Sharpe `1.90` with `9/9` positive years.
 2. **Low-turnover daily mean reversion on ES, YM, and GC** (Daily Internal Bar Strength `IBS`, `RSI2`, and `2-Down` RTH Rebound), which showed a `36/36` parameter plateau and lifted the combined 4-market OOS Sharpe from `2.28` to `2.80` while cutting MaxDD by `20.7%`.
 
-### Do ICT / Smart Money Concepts (FVG, Order Blocks, Liquidity Sweeps) work mechanically?
+</details>
+
+<details>
+<summary><strong>Do ICT / Smart Money Concepts (FVG, Order Blocks, Liquidity Sweeps) work mechanically?</strong></summary>
+
 Not in our audits. Across **83 mechanical ICT/PA definitions** tested on `4.6M` 1-minute bars (`73.5M` event rows), **0 / 83** passed cross-market 5-minute repeatability. In the clean 2,499-cell Market Physics Encyclopedia, **94.76%** of cells were indistinguishable from direction-matched random drift, and in `v11`, **0 / 51** intraday ICT and VWAP setups survived on `ES`, `YM`, and `GC` after realistic commissions and slippage.
 
-### Why do most intraday VWAP and non-NQ breakout strategies fail?
+</details>
+
+<details>
+<summary><strong>Why do most intraday VWAP and non-NQ breakout strategies fail?</strong></summary>
+
 Two reasons: **friction drag** and **market microstructure**. High-turnover intraday VWAP and sweep setups generate thin gross expectancy per trade that collapses under realistic `2t`/`4t` round-trip slippage and CME fees. Meanwhile, `ES`, `YM`, and `GC` exhibit stronger short-horizon mean reversion than `NQ`, causing pure intraday breakout clones tuned on `NQ` to underperform or fail out-of-sample on other futures.
 
-### Can you pass an Apex or prop-firm evaluation trading full-size `NQ`?
+</details>
+
+<details>
+<summary><strong>Can you pass an Apex or prop-firm evaluation trading full-size `NQ`?</strong></summary>
+
 In minute-by-minute EOD and Intraday trailing-drawdown simulations (`APEX_BRIDGE_AND_RUNNER_REPORT.md`), trading full-size `NQ` produced **58% to 100% breach rates** across Apex 50K–100K accounts, and **0** honest strategies hit a 60%/month single-month pass rate. Surviving prop-firm rules requires micro-sizing (`MNQ`) with causal ATR14 volatility targeting.
 
-### Why are there no raw market data files or trading bots in this repository?
+</details>
+
+<details>
+<summary><strong>Why are there no raw market data files or trading bots in this repository?</strong></summary>
+
 Raw CME/COMEX 1-minute historical data (e.g., Databento `GLBX.MDP3`) is licensed and cannot be redistributed, and keeping this repository **research-papers-only** ensures zero credential/PII risk and fast cloning (`~0.6 MB`). Every report documents the exact rules, splits, and friction schedule needed for an independent clean-room reproduction.
 
+</details>
 ---
 
 ## Download & Releases
@@ -280,14 +332,20 @@ git grep -n "Daily_IBS" papers/
 git grep -n "QUARANTINE" papers/
 ```
 
-### 3. Clean-Room Reproduction Protocol
+<details>
+<summary><strong>3. Clean-Room Reproduction Protocol</strong></summary>
+
 To independently reproduce any study in this archive:
 1. Acquire CME Globex 1-minute OHLCV (`ohlcv-1m`) data (e.g., Databento `GLBX.MDP3`) for `NQ.FUT`, `ES.FUT`, `YM.FUT`, and `GC.FUT` (`2018-01-01` to `2026-10-30`), preserving `instrument_id`/`symbol_id` and real trade volume.
 2. Implement `18:00 ET` session anchoring, flat-across-roll isolation, `t+1` open fills, stop-first intrabar resolution, 1-tick limit penetration, and the fee/slippage schedule specified in each report.
 3. Freeze parameter and weight fitting strictly inside `DEV` (`2020–2023`); evaluate untouched on `VAL` (`2024`) and `HOLD` (`2025–2026`).
 4. Verify trade counts, profit factor, 2-tick/4-tick Sharpe, MaxDD, and 20-day block bootstrap CIs against the published tables.
 
-### 4. How to Cite
+</details>
+
+<details>
+<summary><strong>4. How to Cite</strong></summary>
+
 ```bibtex
 @misc{trading_research_papers_2026,
   author = {zackruce},
@@ -298,6 +356,7 @@ To independently reproduce any study in this archive:
 }
 ```
 
+</details>
 ---
 
 ## Setup & Usage Instructions (AI Agents)

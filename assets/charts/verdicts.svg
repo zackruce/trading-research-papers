@@ -1,1 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" role="img" aria-label="Audit survival: 0 of 83 ICT, 0 of 51 intraday, 12 of 2499 cells, 36 of 36 plateau"><rect width="1200" height="530" rx="16" fill="#0d1117"/><g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="48" y="52" font-size="28" font-weight="700" fill="#fff">What survived the red-team audit?</text><text x="48" y="104" font-size="20" fill="#fff">Mechanical ICT patterns</text><rect x="48" y="118" width="760" height="30" rx="7" fill="#21262d"/><rect x="48" y="118" width="8" height="30" rx="7" fill="#d93f0b"/><text x="828" y="142" font-size="21" font-weight="800" fill="#d93f0b">0 / 83</text><text x="48" y="196" font-size="20" fill="#fff">Intraday ICT / VWAP designs</text><rect x="48" y="210" width="760" height="30" rx="7" fill="#21262d"/><rect x="48" y="210" width="8" height="30" rx="7" fill="#d93f0b"/><text x="828" y="234" font-size="21" font-weight="800" fill="#d93f0b">0 / 51</text><text x="48" y="288" font-size="20" fill="#fff">Market-physics cells (BH-FDR)</text><rect x="48" y="302" width="760" height="30" rx="7" fill="#21262d"/><rect x="48" y="302" width="8" height="30" rx="7" fill="#f59e0b"/><text x="828" y="326" font-size="21" font-weight="800" fill="#f59e0b">12 / 2,499</text><text x="48" y="380" font-size="20" fill="#fff">Daily MR parameter plateau</text><rect x="48" y="394" width="760" height="30" rx="7" fill="#21262d"/><rect x="48" y="394" width="760" height="30" rx="7" fill="#10b981"/><text x="828" y="418" font-size="21" font-weight="800" fill="#10b981">36 / 36</text><text x="48" y="486" font-size="17" fill="#9fb3c8">2018–2026 · realistic slippage, fees and out-of-sample splits applied.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="What Works vs What Fails: Red-Team Audit Survival Matrix">
+  <defs>
+    <linearGradient id="vBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="gPass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="gWarn" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="gFail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <style><![CDATA[
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+    ]]></style>
+  </defs>
+
+  <rect width="1200" height="540" rx="16" fill="url(#vBg)"/>
+  <rect x="1" y="1" width="1198" height="538" rx="15" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <text x="44" y="48" class="sans" font-size="26" font-weight="800" fill="#f8fafc">What Works vs. What Fails &#x2014; Red-Team Audit Survival</text>
+  <text x="44" y="72" class="mono" font-size="12.5" fill="#94a3b8">2018-2026 &#x2022; Strictly causal t+1 fills, 2t/4t slippage, CME fees, BH-FDR (q &lt;= 0.05) &amp; untouched 2024-2026 OOS</text>
+
+  <g transform="translate(44, 102)">
+    <!-- Row 1: WORKS - Daily MR Plateau 36/36 -->
+    <rect x="0" y="0" width="84" height="24" rx="12" fill="#064e3b" stroke="#10b981"/>
+    <text x="42" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#6ee7b7">WORKS</text>
+    <text x="98" y="17" class="sans" font-size="16" font-weight="700" fill="#f8fafc">ES / YM / GC Daily Mean-Reversion Parameter Plateau (IBS, RSI2, 2-Down)</text>
+    <rect x="0" y="32" width="860" height="28" rx="7" fill="#1e293b"/>
+    <rect x="0" y="32" width="860" height="28" rx="7" fill="url(#gPass)">
+      <animate attributeName="width" from="0" to="860" dur="1.2s" fill="freeze"/>
+    </rect>
+    <text x="880" y="52" class="mono" font-size="17" font-weight="800" fill="#34d399">36 / 36 (100%)</text>
+
+    <!-- Row 2: WORKS - NQ 5-Engine Portfolio 9/9 Positive Years -->
+    <g transform="translate(0, 82)">
+      <rect x="0" y="0" width="84" height="24" rx="12" fill="#064e3b" stroke="#10b981"/>
+      <text x="42" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#6ee7b7">WORKS</text>
+      <text x="98" y="17" class="sans" font-size="16" font-weight="700" fill="#f8fafc">NQ 5-Engine Portfolio (UPG_5Eng_InvVol_DEV) Positive Calendar Years</text>
+      <rect x="0" y="32" width="860" height="28" rx="7" fill="#1e293b"/>
+      <rect x="0" y="32" width="860" height="28" rx="7" fill="url(#gPass)">
+        <animate attributeName="width" from="0" to="860" dur="1.2s" begin="0.15s" fill="freeze"/>
+      </rect>
+      <text x="880" y="52" class="mono" font-size="17" font-weight="800" fill="#38bdf8">9 / 9 yrs (100%)</text>
+    </g>
+
+    <!-- Row 3: NOISE - Market Physics BH-FDR 12/2499 -->
+    <g transform="translate(0, 164)">
+      <rect x="0" y="0" width="84" height="24" rx="12" fill="#78350f" stroke="#f59e0b"/>
+      <text x="42" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#fde68a">NOISE</text>
+      <text x="98" y="17" class="sans" font-size="16" font-weight="700" fill="#f8fafc">Market Physics Encyclopedia Cells Passing BH-FDR (94.8% coin flips)</text>
+      <rect x="0" y="32" width="860" height="28" rx="7" fill="#1e293b"/>
+      <rect x="0" y="32" width="16" height="28" rx="7" fill="url(#gWarn)">
+        <animate attributeName="width" from="0" to="16" dur="0.9s" begin="0.3s" fill="freeze"/>
+      </rect>
+      <text x="880" y="52" class="mono" font-size="17" font-weight="800" fill="#fbbf24">12 / 2,499 (0.5%)</text>
+    </g>
+
+    <!-- Row 4: FAILS - Mechanical ICT 0/83 -->
+    <g transform="translate(0, 246)">
+      <rect x="0" y="0" width="84" height="24" rx="12" fill="#7f1d1d" stroke="#ef4444"/>
+      <text x="42" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#fecaca">FAILS</text>
+      <text x="98" y="17" class="sans" font-size="16" font-weight="700" fill="#f8fafc">Mechanical ICT / SMC Patterns (FVG, OB, BOS/MSS, Sweeps, Killzones)</text>
+      <rect x="0" y="32" width="860" height="28" rx="7" fill="#1e293b"/>
+      <rect x="0" y="32" width="8" height="28" rx="4" fill="url(#gFail)">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="880" y="52" class="mono" font-size="17" font-weight="800" fill="#f87171">0 / 83 (0.0%)</text>
+    </g>
+
+    <!-- Row 5: FAILS - Intraday ICT / VWAP 0/51 -->
+    <g transform="translate(0, 328)">
+      <rect x="0" y="0" width="84" height="24" rx="12" fill="#7f1d1d" stroke="#ef4444"/>
+      <text x="42" y="16" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#fecaca">FAILS</text>
+      <text x="98" y="17" class="sans" font-size="16" font-weight="700" fill="#f8fafc">Intraday ICT &amp; High-Turnover VWAP Designs on ES / YM / GC (2t/4t)</text>
+      <rect x="0" y="32" width="860" height="28" rx="7" fill="#1e293b"/>
+      <rect x="0" y="32" width="8" height="28" rx="4" fill="url(#gFail)">
+        <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="880" y="52" class="mono" font-size="17" font-weight="800" fill="#f87171">0 / 51 (0.0%)</text>
+    </g>
+  </g>
+
+  <rect x="44" y="494" width="1112" height="28" rx="6" fill="#0f172a" stroke="#1e293b"/>
+  <text x="60" y="512" class="mono" font-size="11.5" fill="#cbd5e1">
+    Full-size NQ on Apex 50K-100K evals: 58%-100% breach rate (0 strategies pass 60%/mo) &#x2022; Micro MNQ + causal ATR14 sizing required.
+  </text>
+</svg>
