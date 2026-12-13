@@ -47,11 +47,29 @@ Every claim in these **115 empirical research papers** is tested across **9 year
 | ❌ **FAILS** | **Full-Size `NQ` on Prop-Firm Evals & "60%/mo" Claims** | **58%–100% Breach** | **0** honest strategies pass a 60%/mo single-month target; full-size `NQ` blows Apex 50K–100K trailing drawdowns | [Apex_100K_Verdict.md](papers/05-apex-evaluation-studies/Apex_100K_Verdict.md) |
 | 🚫 **QUARANTINED** | **Data-Mined / Lookahead Rescues** (`K1_GapAlign_15mDisplace`, Seline London Reversal, `E6` Partials) | **Overfit / Bugged** | Permanently quarantined after forensic red-team audits exposed 345,600-trial winner's curse and post-hoc snooping | [MASTER_RED_TEAM_AUDIT_AND_FIXES.md](papers/03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md) |
 
+<div align="center">
+
+<img src="assets/charts/verdicts.svg" alt="Audit survival: 0 of 83 ICT patterns, 0 of 51 intraday designs, 12 of 2,499 cells, 36 of 36 plateau" width="100%" />
+
+</div>
+
 ---
 
 ## Headline Scorecard
 
 Summary across all five major research campaigns (**~12.2M 1-minute bars**: `NQ` 3.01M, `ES` 3.11M, `YM` 3.09M, `GC` 3.01M; `2018-01-01` to `2026-10-30`):
+
+<div align="center">
+
+<img src="assets/charts/dataset.svg" alt="Dataset: NQ 3.01M, ES 3.11M, YM 3.09M, GC 3.01M one-minute bars" width="100%" />
+
+</div>
+
+<div align="center">
+
+<img src="assets/charts/sharpe.svg" alt="Sharpe lift: 2.06 to 2.45 overall, 2.28 to 2.80 out of sample" width="100%" />
+
+</div>
 
 | Campaign / Study | Scope Tested | Verdict | Key Verified Metrics | Flagship Paper |
 | :--- | :--- | :---: | :--- | :--- |
