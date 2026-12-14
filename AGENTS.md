@@ -6,7 +6,7 @@ This file provides structured instructions for AI agents (coding agents, researc
 
 ## 1. Repository Contract & Scope
 
-- **Papers-Only Archive:** This repository contains **115 sanitized Markdown research papers** under `papers/`. It intentionally excludes raw market data (`.parquet`, `.csv`, `.dbn`, `.zip`), API keys, broker configs, and proprietary execution scripts.
+- **Papers-Only Archive:** This repository contains **116 sanitized Markdown research papers** under `papers/`. It intentionally excludes raw market data (`.parquet`, `.csv`, `.dbn`, `.zip`), API keys, broker configs, and proprietary execution scripts.
 - **No Local Data Required:** You can answer research questions, audit claims, compare strategies, extract specifications, and design clean-room implementations directly from the Markdown files without needing Databento access or local backtest artifacts.
 - **Do Not Hallucinate Missing Files:** Some papers reference internal artifact paths from the original research workspace (e.g., `runs/strategy_lab/...`, `*.parquet`, `*.py`). Those files are intentionally omitted from this public papers-only repo—do not claim they exist in this checkout.
 
@@ -14,11 +14,12 @@ This file provides structured instructions for AI agents (coding agents, researc
 
 ## 2. Canonical Reading Order & Routing Map
 
-Route user queries to the authoritative paper(s) first instead of scanning all 115 files blindly:
+Route user queries to the authoritative paper(s) first instead of scanning all 116 files blindly:
 
 | User Question / Topic | Start With These Files |
 | :--- | :--- |
 | Overall findings, portfolio performance, or best strategies | `README.md`, `papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md`, `papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md` |
+| True 1-minute volume VWAP vs. TWAP proxy validation (`NQ`, `GC`) | `papers/04-algovibes-2026-and-cross-market/TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md`, `papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md` |
 | Red-team bugs, invalidated claims, or quarantined strategies | `papers/03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md`, `v6_kaggle_quant_RED_TEAM_QUARANTINE.md`, `v7_seline_reversal_RED_TEAM_QUARANTINE.md` |
 | Does ICT / Smart Money Concepts / price action work mechanically? | `papers/02-ict-and-market-physics-audits/ICT_Terminology_Audit.md`, `papers/02-ict-and-market-physics-audits/Market_Physics_Encyclopedia_Clean_2018_2026.md` |
 | Cross-market diversification (`ES`, `YM`, `GC` paired with `NQ`) | `papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md`, `papers/03-strategy-lab-and-red-team-audits/V9_UNTOUCHED_ES_YM_REPORT.md` |
@@ -57,10 +58,10 @@ When synthesizing or quoting results from this repository, enforce these rules s
 Use these read-only commands to ground answers quickly:
 
 ```bash
-# List all 33 core papers (excluding the 82 continuous experiment reports)
+# List all 34 core papers (excluding the 82 continuous experiment reports)
 find papers -maxdepth 2 -name "*.md" | sort
 
-# Search for a specific engine, metric, or rule across all 115 papers
+# Search for a specific engine, metric, or rule across all 116 papers
 git grep -n "UPG_5Eng_InvVol_DEV" papers/
 git grep -n "M03a_Daily_IBS_LongOnly" papers/
 git grep -n "PA_SessionMom_Cont" papers/

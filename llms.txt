@@ -1,6 +1,6 @@
 # Quantitative Futures Trading Research Papers (2018-2026)
 
-> Open, evidence-backed empirical archive of 115 red-team-audited research papers testing what actually works—and what fails—in CME Equity Index (NQ/MNQ, ES/MES, YM/MYM) and COMEX Gold (GC/MGC) futures across 12.2 million 1-minute bars (2018-2026). All strategies are evaluated under strictly causal next-bar-open fills, stop-first intrabar resolution, exact quarterly contract-roll protection, realistic CME/Tradovate fees, 2-tick/4-tick round-trip slippage stress, Benjamini-Hochberg FDR, 5,000x 20-day block bootstrap, and direction-matched drift-null controls.
+> Open, evidence-backed empirical archive of 116 red-team-audited research papers testing what actually works—and what fails—in CME Equity Index (NQ/MNQ, ES/MES, YM/MYM) and COMEX Gold (GC/MGC) futures across 12.2 million 1-minute bars (2018-2026). All strategies are evaluated under strictly causal next-bar-open fills, stop-first intrabar resolution, exact quarterly contract-roll protection, realistic CME/Tradovate fees, 2-tick/4-tick round-trip slippage stress, Benjamini-Hochberg FDR, 5,000x 20-day block bootstrap, and direction-matched drift-null controls.
 
 Repository: https://github.com/zackruce/trading-research-papers
 License: MIT
@@ -22,13 +22,14 @@ Scope: Sanitized Markdown research papers and documentation only (no raw Databen
 
 ## Key Documents for AI Agents & Search Engines
 
-- [Repository Overview & Scorecard](https://github.com/zackruce/trading-research-papers/blob/main/README.md): Executive summary, What Works vs. What Fails matrix, Mermaid pipeline & portfolio diagrams, FAQ, and complete index of all 115 papers.
+- [Repository Overview & Scorecard](https://github.com/zackruce/trading-research-papers/blob/main/README.md): Executive summary, What Works vs. What Fails matrix, Mermaid pipeline & portfolio diagrams, FAQ, and complete index of all 116 papers.
 - [AI Agent Operating Guide](https://github.com/zackruce/trading-research-papers/blob/main/AGENTS.md): Strict citation rules, metric qualification rules (instrument, slippage, split, Apex mode), and red-team quarantine list.
 - [Master Red-Team Audit & Fixes](https://github.com/zackruce/trading-research-papers/blob/main/papers/03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md): Complete forensic log of lookahead, roll-gap, and multiple-testing bugs discovered and remediated across campaigns v2-v8.
 
 ## Flagship Research Papers
 
 - [Algovibes 2026 Research Report (v10)](https://github.com/zackruce/trading-research-papers/blob/main/papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md): 108/108 verified 2026 @Algovibes videos audited across 20 strategies x 4 markets (115,761 trades) and the 5-engine NQ/MNQ portfolio.
+- [True 1m Volume VWAP vs. TWAP Validation Report](https://github.com/zackruce/trading-research-papers/blob/main/papers/04-algovibes-2026-and-cross-market/TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md): Atomic 1m Databento volume backfill audit (`NQ` 2.31M rows, `GC` 2.32M rows, 0 nulls) and side-by-side true VWAP vs. TWAP stress validation (`UPG_5Eng_InvVol_DEV` lifts to `+$965,872` / 2t Sh `2.09` / OOS Sh `2.31`; `A6_VWAP_Flip_1m` still collapses under slippage).
 - [Cross-Market Diversification Report (v11)](https://github.com/zackruce/trading-research-papers/blob/main/papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md): 117 non-breakout runs across ES, YM, and GC (116,394 trades), intraday ICT/VWAP failure proof, and the 4-market portfolio lifting OOS Sharpe to 2.80.
 - [Apex Bridge & Runner Report](https://github.com/zackruce/trading-research-papers/blob/main/papers/04-algovibes-2026-and-cross-market/APEX_BRIDGE_AND_RUNNER_REPORT.md): Minute-by-minute Apex 50K/60K/100K (EOD & Intraday) bridge, NQ vs. MNQ breach rates, and causal ATR14 sizing.
 - [Market Physics Encyclopedia (Clean 2018-2026)](https://github.com/zackruce/trading-research-papers/blob/main/papers/02-ict-and-market-physics-audits/Market_Physics_Encyclopedia_Clean_2018_2026.md): Canonical 2,499-cell statistical audit of price action and ICT concepts with direction-matched nulls and BH-FDR.

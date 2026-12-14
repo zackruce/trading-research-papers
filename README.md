@@ -5,7 +5,7 @@
 <br />
 
 [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-22c55e?style=flat-square&logo=github&logoColor=white)](https://github.com/zackruce/trading-research-papers/releases/latest)
-[![Papers](https://img.shields.io/badge/Research_Papers-115-1f6feb?style=flat-square)](#repository-structure--paper-index)
+[![Papers](https://img.shields.io/badge/Research_Papers-116-1f6feb?style=flat-square)](#repository-structure--paper-index)
 [![Dataset](https://img.shields.io/badge/Dataset-12.2M_1m_Bars_(2018--2026)-0e8a16?style=flat-square)](#methodology--audit-standards)
 [![Markets](https://img.shields.io/badge/Markets-NQ_%C2%B7_ES_%C2%B7_YM_%C2%B7_GC-5319e7?style=flat-square)](#what-actually-works-vs-what-fails)
 [![Audit](https://img.shields.io/badge/Audit-Red--Team_Verified-d93f0b?style=flat-square)](papers/03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md)
@@ -30,7 +30,7 @@
 
 Most online trading content only publishes cherry-picked screenshots, zero-slippage backtests, or survivorship-biased narratives. **This repository is an open, evidence-backed archive for futures traders and quantitative researchers who want to see what actually works—and what fails—when tested honestly.**
 
-Every claim in these **115 empirical research papers** is tested across **9 years (2018–2026)** of CME Equity Index (`NQ`/`MNQ`, `ES`/`MES`, `YM`/`MYM`) and COMEX Gold (`GC`/`MGC`) 1-minute futures data (**~12.2 million bars**) under strictly causal next-bar-open execution, stop-first intrabar resolution, exact contract-roll protection, realistic CME/Tradovate commissions, **2-tick and 4-tick round-trip slippage stress**, Benjamini-Hochberg FDR (`q <= 0.05`), 5,000× block bootstraps, and direction-matched drift-null controls.
+Every claim in these **116 empirical research papers** is tested across **9 years (2018–2026)** of CME Equity Index (`NQ`/`MNQ`, `ES`/`MES`, `YM`/`MYM`) and COMEX Gold (`GC`/`MGC`) 1-minute futures data (**~12.2 million bars**) under strictly causal next-bar-open execution, stop-first intrabar resolution, exact contract-roll protection, realistic CME/Tradovate commissions, **2-tick and 4-tick round-trip slippage stress**, Benjamini-Hochberg FDR (`q <= 0.05`), 5,000× block bootstraps, and direction-matched drift-null controls.
 
 > **Research Papers Only (Zero Hype, Zero Proprietary Lock-In):** This archive intentionally contains **only sanitized Markdown research papers and documentation**. Raw Databento market data (`.parquet`, `.csv`, `.dbn`, `.zip`), API keys, broker credentials, and proprietary execution scripts are excluded. Every finding is self-contained and reproducible in a clean room using the documented methodology.
 
@@ -160,7 +160,7 @@ trading-research-papers/
     ├── 01-foundations-and-methodology/                # 8 papers: runbooks, initial ICT/SMC & ORB baselines
     ├── 02-ict-and-market-physics-audits/              # 7 papers: 83-pattern audit, cross-TF combos, clean encyclopedia
     ├── 03-strategy-lab-and-red-team-audits/           # 8 papers: v2–v9 studies, forensic remediation & quarantines
-    ├── 04-algovibes-2026-and-cross-market/            # 3 flagship papers: v10 Algovibes, Apex bridge, v11 diversification
+    ├── 04-algovibes-2026-and-cross-market/            # 4 flagship papers: v10 Algovibes, True 1m VWAP, Apex bridge, v11 diversification
     └── 05-apex-evaluation-studies/                    # 7 core Apex studies + 82 continuous experiment reports
 ```
 
@@ -169,7 +169,7 @@ trading-research-papers/
 
 | Filter / Focus | Primary Markets | Recommended Starting Papers |
 | :--- | :---: | :--- |
-| **Verified NQ Portfolio (`v10`)** | `NQ` / `MNQ` | [`ALGOVIBES_2026_RESEARCH_REPORT.md`](papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md) · [`Research_Paper_Trade_Journal_v3.md`](papers/03-strategy-lab-and-red-team-audits/Research_Paper_Trade_Journal_v3.md) |
+| **Verified NQ Portfolio (`v10`)** | `NQ` / `MNQ` | [`ALGOVIBES_2026_RESEARCH_REPORT.md`](papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md) · [`TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md`](papers/04-algovibes-2026-and-cross-market/TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md) · [`Research_Paper_Trade_Journal_v3.md`](papers/03-strategy-lab-and-red-team-audits/Research_Paper_Trade_Journal_v3.md) |
 | **Cross-Market Diversifiers (`v11`)** | `ES` · `YM` · `GC` | [`V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md`](papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md) · [`V9_UNTOUCHED_ES_YM_REPORT.md`](papers/03-strategy-lab-and-red-team-audits/V9_UNTOUCHED_ES_YM_REPORT.md) |
 | **ICT / SMC &amp; Market Physics Audits** | `NQ` · `GC` | [`ICT_Terminology_Audit.md`](papers/02-ict-and-market-physics-audits/ICT_Terminology_Audit.md) · [`Market_Physics_Encyclopedia_Clean_2018_2026.md`](papers/02-ict-and-market-physics-audits/Market_Physics_Encyclopedia_Clean_2018_2026.md) |
 | **Prop-Firm / Apex &amp; Monte Carlo** | `MNQ` / `NQ` | [`APEX_BRIDGE_AND_RUNNER_REPORT.md`](papers/04-algovibes-2026-and-cross-market/APEX_BRIDGE_AND_RUNNER_REPORT.md) · [`Apex_100K_Verdict.md`](papers/05-apex-evaluation-studies/Apex_100K_Verdict.md) · [`START_TODAY_PLAYBOOK.md`](papers/03-strategy-lab-and-red-team-audits/START_TODAY_PLAYBOOK.md) |
@@ -181,6 +181,7 @@ trading-research-papers/
 | Paper | Summary |
 | :--- | :--- |
 | [ALGOVIBES_2026_RESEARCH_REPORT.md](papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md) | **Flagship (`v10`):** 4-iteration empirical audit of 108/108 verified 2026 `@Algovibes` videos, stress tests, overnight-bias upgrades, and 5-engine NQ/MNQ portfolio. |
+| [TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md](papers/04-algovibes-2026-and-cross-market/TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md) | **Flagship (`v10` Volume Audit):** Atomic 1m Databento volume backfill (`NQ`/`GC`, 0 nulls) and side-by-side true VWAP vs. TWAP stress validation (`UPG_5Eng_InvVol_DEV` lifts to `+$965,872` / 2t Sh `2.09` / OOS Sh `2.31`; `A6_VWAP_Flip_1m` still collapses). |
 | [APEX_BRIDGE_AND_RUNNER_REPORT.md](papers/04-algovibes-2026-and-cross-market/APEX_BRIDGE_AND_RUNNER_REPORT.md) | **Flagship (`v10` Bridge):** Exact minute-by-minute Apex 50K/60K/100K (EOD & Intraday) bridge, NQ vs. MNQ breach analysis, and causal ATR14-targeted sizing. |
 | [V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md](papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md) | **Flagship (`v11`):** 117 non-breakout runs across ES, YM, and GC; daily IBS/RSI2/2-Down survivors; 4-market portfolio lifting OOS Sharpe to `2.80`. |
 
@@ -295,7 +296,7 @@ Raw CME/COMEX 1-minute historical data (e.g., Databento `GLBX.MDP3`) is licensed
 
 ## Download & Releases
 
-Download the complete offline archive of all **115 red-team-audited research papers** from **[GitHub Releases (v1.0.0)](https://github.com/zackruce/trading-research-papers/releases/latest)**:
+Download the complete offline archive of all **116 red-team-audited research papers** from **[GitHub Releases (v1.0.0)](https://github.com/zackruce/trading-research-papers/releases/latest)**:
 
 - **[`trading-research-papers-v1.0.0.zip`](https://github.com/zackruce/trading-research-papers/releases/download/v1.0.0/trading-research-papers-v1.0.0.zip)** (Windows / cross-platform)
 - **[`trading-research-papers-v1.0.0.tar.gz`](https://github.com/zackruce/trading-research-papers/releases/download/v1.0.0/trading-research-papers-v1.0.0.tar.gz)** (macOS / Linux)
@@ -317,7 +318,7 @@ cd trading-research-papers
 - **ICT / Price-Action Audit Track:** [`ICT_Terminology_Audit.md`](papers/02-ict-and-market-physics-audits/ICT_Terminology_Audit.md) → [`Market_Physics_Encyclopedia_Clean_2018_2026.md`](papers/02-ict-and-market-physics-audits/Market_Physics_Encyclopedia_Clean_2018_2026.md).
 - **Prop-Firm Risk Track:** [`APEX_BRIDGE_AND_RUNNER_REPORT.md`](papers/04-algovibes-2026-and-cross-market/APEX_BRIDGE_AND_RUNNER_REPORT.md) → [`Apex_100K_Verdict.md`](papers/05-apex-evaluation-studies/Apex_100K_Verdict.md) → [`START_TODAY_PLAYBOOK.md`](papers/03-strategy-lab-and-red-team-audits/START_TODAY_PLAYBOOK.md).
 
-### 2. Search Across All 115 Papers
+### 2. Search Across All 116 Papers
 Use `git grep` or `ripgrep` (`rg`) to query any metric, strategy ID, or audit finding:
 
 ```bash
@@ -352,7 +353,7 @@ To independently reproduce any study in this archive:
   title  = {Quantitative Futures Trading Research Papers (2018--2026): Empirical Audits of What Works vs. What Fails in CME NQ, ES, YM, and COMEX GC Futures},
   year   = {2026},
   url    = {https://github.com/zackruce/trading-research-papers},
-  note   = {Sanitized research-papers-only archive of 115 red-team-audited studies}
+  note   = {Sanitized research-papers-only archive of 116 red-team-audited studies}
 }
 ```
 

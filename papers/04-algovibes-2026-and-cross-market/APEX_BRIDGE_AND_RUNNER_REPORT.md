@@ -90,3 +90,13 @@ python runs/strategy_lab/v10_algovibes_2026/live_paper_runner.py \
   --state-out runs/strategy_lab/v10_algovibes_2026/paper_replay_state.json
 ```
 - Verified May 2025–Oct 2026 dry-run replay (`553,813` 1m bars, `178,499` real-volume VWAP bars, `270` closed trades across all 5 engines): reached the 50K EOD `$3,000` profit target (`target_reached: true`, realized peak `+$7,876.66`, final `+$5,425.60`) in `2.13s`.
+
+---
+
+## Related Flagship Papers
+
+- [Algovibes 2026 Research Report (v10)](ALGOVIBES_2026_RESEARCH_REPORT.md) — 108-video audit and 5-engine NQ/MNQ portfolio construction.
+- [True 1m Volume VWAP vs. TWAP Validation Report](TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md) — Exact 1-minute volume backfill audit verifying production VWAP parity.
+- [Cross-Market Diversification Report (v11)](V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md) — ES/YM/GC daily mean-reversion sleeves (including Apex-compatible RTH `ES M06_Daily_2Down_Rebound`).
+- [Apex 100K Verdict](../05-apex-evaluation-studies/Apex_100K_Verdict.md) · [Start Today Playbook (LucidFlex 50K)](../03-strategy-lab-and-red-team-audits/START_TODAY_PLAYBOOK.md)
+- [Repository Home](../../README.md)

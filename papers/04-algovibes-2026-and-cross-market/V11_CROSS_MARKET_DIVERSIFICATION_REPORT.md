@@ -127,3 +127,13 @@ Using exact CME micro tick values & fees (`MNQ` $1.04, `MES` $1.04, `MYM` $1.04,
    - `runs/strategy_lab/v11_cross_market_div/iter3_stress_and_controls.py` (+ `iter3_stress_results.json`)
    - `runs/strategy_lab/v11_cross_market_div/iter4_portfolio_integration.py` (+ `iter4_portfolio_results.json`)
    - `runs/strategy_lab/v11_cross_market_div/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md`
+
+---
+
+## Related Flagship Papers
+
+- [Algovibes 2026 Research Report (v10)](ALGOVIBES_2026_RESEARCH_REPORT.md) — NQ 5-engine baseline (`UPG_5Eng_InvVol_DEV`) paired with v11 cross-market sleeves.
+- [True 1m Volume VWAP vs. TWAP Validation Report](TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md) — Real 1-minute volume audit confirming GC intraday breakout failure is structural.
+- [Apex Bridge & Runner Report](APEX_BRIDGE_AND_RUNNER_REPORT.md) — Prop-firm trailing drawdown bridge and causal ATR14 MNQ sizing.
+- [Untouched ES & YM Validation (v9)](../03-strategy-lab-and-red-team-audits/V9_UNTOUCHED_ES_YM_REPORT.md) · [Master Red-Team Audit & Fixes](../03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md)
+- [Repository Home](../../README.md)

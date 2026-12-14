@@ -154,3 +154,13 @@ The 5 uncorrelated upgraded engines (`E1` Noise Band + Align ON Bias, `E2` Joop 
    - `iter3_combinations_and_stability.py` -> `iter3_combinations_results.json`
    - `iter4_audit_and_final_portfolio.py`
    - `compute_metrics_summary.py`
+
+---
+
+## Related Flagship Papers
+
+- [True 1m Volume VWAP vs. TWAP Validation Report](TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md) — Exact 1-minute Databento volume backfill audit (`NQ`/`GC`) confirming `S01`/`E1` and `UPG_5Eng_InvVol_DEV` lift under true volume VWAP.
+- [Apex Bridge & Runner Report](APEX_BRIDGE_AND_RUNNER_REPORT.md) — Minute-by-minute Apex 50K/60K/100K (EOD & Intraday) bridge and causal ATR14 MNQ sizing.
+- [Cross-Market Diversification Report (v11)](V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md) — 117 non-breakout runs across ES, YM, and GC lifting 4-market OOS Sharpe to `2.80`.
+- [Master Red-Team Audit & Fixes](../03-strategy-lab-and-red-team-audits/MASTER_RED_TEAM_AUDIT_AND_FIXES.md) — Complete forensic log of lookahead, roll-gap, and multiple-testing remediations.
+- [Repository Home](../../README.md)

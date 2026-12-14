@@ -93,7 +93,7 @@
       <text x="44" y="146" fill="url(#accentGreen)" font-size="25" font-weight="700" filter="url(#glow)">- And What Fails Under Real-World Audits</text>
 
       <!-- Subtitle -->
-      <text x="44" y="182" fill="#cbd5e1" font-size="15.5">115 red-team-verified research papers across CME NQ, ES, YM &amp; COMEX GC (12.2M 1m bars).</text>
+      <text x="44" y="182" fill="#cbd5e1" font-size="15.5">116 red-team-verified research papers across CME NQ, ES, YM &amp; COMEX GC (12.2M 1m bars).</text>
       <text x="44" y="204" fill="#94a3b8" class="mono" font-size="13">Causal t+1 fills &#x2022; 2t/4t slippage &#x2022; CME fees &#x2022; BH-FDR &#x2022; 5,000x bootstrap &#x2022; drift-nulls</text>
 
       <!-- Glowing Stat Pills -->
@@ -107,7 +107,7 @@
         <rect x="180" y="0" width="162" height="64" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4">
           <animate attributeName="stroke-opacity" values="0.4;0.95;0.4" dur="2.9s" begin="0.5s" repeatCount="indefinite"/>
         </rect>
-        <text x="194" y="27" fill="#38bdf8" font-size="20" font-weight="800" filter="url(#glow)">115 Papers</text>
+        <text x="194" y="27" fill="#38bdf8" font-size="20" font-weight="800" filter="url(#glow)">116 Papers</text>
         <text x="194" y="48" fill="#94a3b8" font-size="11.5">12.2M 1-Min Bars</text>
 
         <rect x="356" y="0" width="170" height="64" rx="10" fill="#0f172a" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.4">
