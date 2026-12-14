@@ -4,7 +4,7 @@
 
 <br />
 
-[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-22c55e?style=flat-square&logo=github&logoColor=white)](https://github.com/zackruce/trading-research-papers/releases/latest)
+[![Release v1.1.0](https://img.shields.io/badge/Release-v1.1.0-22c55e?style=flat-square&logo=github&logoColor=white)](https://github.com/zackruce/trading-research-papers/releases/latest)
 [![Papers](https://img.shields.io/badge/Research_Papers-116-1f6feb?style=flat-square)](#repository-structure--paper-index)
 [![Dataset](https://img.shields.io/badge/Dataset-12.2M_1m_Bars_(2018--2026)-0e8a16?style=flat-square)](#methodology--audit-standards)
 [![Markets](https://img.shields.io/badge/Markets-NQ_%C2%B7_ES_%C2%B7_YM_%C2%B7_GC-5319e7?style=flat-square)](#what-actually-works-vs-what-fails)
@@ -12,7 +12,7 @@
 [![AI Ready](https://img.shields.io/badge/AI_Search-llms.txt_%2B_AGENTS.md-0891b2?style=flat-square)](llms.txt)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-[Download (v1.0.0)](#download--releases) •
+[Download (v1.1.0)](#download--releases) •
 [What Works vs. Fails](#what-actually-works-vs-what-fails) •
 [Campaign Scorecard](#headline-scorecard) •
 [Pipeline](#causal-research--red-team-pipeline) •
@@ -97,6 +97,7 @@ Summary across all five major research campaigns (**~12.2M 1-minute bars**: `NQ`
 | **ICT & PA Terminology Audit** | 83 mechanical definitions (`NQ` & `GC`, 4.6M 1m bars, 73.5M event rows) | ❌ No Edge | **0 / 83** passed cross-market 5m repeatability screen | [ICT_Terminology_Audit.md](papers/02-ict-and-market-physics-audits/ICT_Terminology_Audit.md) |
 | **Market Physics Encyclopedia (`v8` Clean)** | 2,499 non-overlapping year × concept × TF cells (`NQ` & `GC`) | ⚠️ 94.8% Noise | **94.76%** coin flips; **12 / 2,499** BH-FDR (`q <= 0.05`); `PA_SessionMom_Cont` (NQ 1H) only non-1m pooled survivor | [Market_Physics_Encyclopedia_Clean_2018_2026.md](papers/02-ict-and-market-physics-audits/Market_Physics_Encyclopedia_Clean_2018_2026.md) |
 | **Algovibes 2026 Audit (`v10`)** | 108/108 verified 2026 videos → 20 strategies × 4 markets (115,761 trades) | ✅ NQ Portfolio | `UPG_5Eng_InvVol_DEV`: **+$1,001,919** (1t Sh **2.17**), 4t Sh **1.90**, +1m delay Sh **2.06**, **9/9** positive yrs; MNQ 1t **+$97,121** (Sh **2.10**, DD `-$4,129`) | [ALGOVIBES_2026_RESEARCH_REPORT.md](papers/04-algovibes-2026-and-cross-market/ALGOVIBES_2026_RESEARCH_REPORT.md) |
+| **True 1m Volume VWAP Audit (`v10`)** | Exact 1m Databento volume backfill (`NQ` 2.31M, `GC` 2.32M rows; 0 nulls) vs. TWAP proxy | ✅ Edge Lifts | `S01`/`E1` & `UPG_5Eng_InvVol_DEV` lift under true VWAP (**+$965,872**, 2t Sh **2.09**, OOS Sh **2.31**); `GC` breakout failure structural; `A6` VWAP flip still collapses | [TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md](papers/04-algovibes-2026-and-cross-market/TRUE_1M_VOLUME_VWAP_VALIDATION_REPORT.md) |
 | **Cross-Market Diversification (`v11`)** | 117 non-breakout runs (39 designs × `ES`, `YM`, `GC`; 116,394 trades) | ✅ 4-Market Lift | **0 / 51** intraday ICT/VWAP survived; daily IBS/RSI2/2-Down survivors (**36/36** plateau) lift 2t ALL Sh **2.06 → 2.45**, OOS Sh **2.28 → 2.80**, MaxDD **-20.7%** | [V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md](papers/04-algovibes-2026-and-cross-market/V11_CROSS_MARKET_DIVERSIFICATION_REPORT.md) |
 | **Apex & Prop-Firm Evaluations** | Apex 50K/60K/100K (EOD & Intraday) + LucidFlex 50K 24m Monte Carlo | ⚠️ Strict Sizing | **0** honest strategies hit 60%/mo single-month pass; full-size `NQ` breaches **58%–100%**; **`MNQ` + causal ATR14 sizing** required; `$1k` start carries **19.5%–23.9%** 24m zero-payout risk | [APEX_BRIDGE_AND_RUNNER_REPORT.md](papers/04-algovibes-2026-and-cross-market/APEX_BRIDGE_AND_RUNNER_REPORT.md) |
 
@@ -296,10 +297,10 @@ Raw CME/COMEX 1-minute historical data (e.g., Databento `GLBX.MDP3`) is licensed
 
 ## Download & Releases
 
-Download the complete offline archive of all **116 red-team-audited research papers** from **[GitHub Releases (v1.0.0)](https://github.com/zackruce/trading-research-papers/releases/latest)**:
+Download the complete offline archive of all **116 red-team-audited research papers** from **[GitHub Releases (v1.1.0)](https://github.com/zackruce/trading-research-papers/releases/latest)**:
 
-- **[`trading-research-papers-v1.0.0.zip`](https://github.com/zackruce/trading-research-papers/releases/download/v1.0.0/trading-research-papers-v1.0.0.zip)** (Windows / cross-platform)
-- **[`trading-research-papers-v1.0.0.tar.gz`](https://github.com/zackruce/trading-research-papers/releases/download/v1.0.0/trading-research-papers-v1.0.0.tar.gz)** (macOS / Linux)
+- **[`trading-research-papers-v1.1.0.zip`](https://github.com/zackruce/trading-research-papers/releases/download/v1.1.0/trading-research-papers-v1.1.0.zip)** (Windows / cross-platform)
+- **[`trading-research-papers-v1.1.0.tar.gz`](https://github.com/zackruce/trading-research-papers/releases/download/v1.1.0/trading-research-papers-v1.1.0.tar.gz)** (macOS / Linux)
 
 ---
 
